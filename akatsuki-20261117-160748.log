@@ -1,0 +1,78 @@
+2026-11-17T15:04:14+00:00 [payload] TCP debug listener on 0.0.0.0:9023
+2026-11-17T15:04:14+00:00 [payload] UDP listener on 0.0.0.0:9023
+2026-11-17T15:04:14+00:00 [klog] UDP listener on 0.0.0.0:3232 -- payload printf
+2026-11-17T15:04:14+00:00 [run] server up on 192.168.1.75:8000
+2026-11-17T15:04:17+00:00 [run] page /
+2026-11-17T15:04:21+00:00 [run] page /index.html
+2026-11-17T15:06:16+00:00 [run] page /
+2026-11-17T15:06:19+00:00 [run] page /launch.html
+2026-11-17T15:06:19+00:00 [page] launch.html alive ?v=sploithen118&log=1&afterglow=run&mode=goldhen&payload=goldhen.bin&attempts=15&g=drain:16&g=drainsz:0x4000
+2026-11-17T15:06:19+00:00 [ui] jb-g loaded ?v=sploithen118&log=1&afterglow=run&mode=goldhen&payload=goldhen.bin&attempts=15&g=drain:16&g=drainsz:0x4000
+2026-11-17T15:06:19+00:00 [wk] 1/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-17T15:06:19+00:00 [wk] 1/15 SSV-BUILD k=2-n=16
+2026-11-17T15:06:19+00:00 [wk] 1/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-17T15:06:19+00:00 [wk] 1/15 SSV-BUILT duplicate-index=2
+2026-11-17T15:06:19+00:00 [wk] 1/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-17T15:06:19+00:00 [wk] 1/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-17T15:06:19+00:00 [wk] 1/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-17T15:06:19+00:00 [wk] 1/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-17T15:06:19+00:00 [wk] 1/15 ADDROF-COVERAGE chars=924176-need=1848336-have=3200000-minSlots=231042
+2026-11-17T15:06:19+00:00 [wk] 1/15 ADDROF-RETURNED sploithen-core-114
+2026-11-17T15:06:19+00:00 [wk] 1/15 SSV-GROOM-ENTER n=16
+2026-11-17T15:06:19+00:00 [wk] 1/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-17T15:06:19+00:00 [wk] 1/15 ADDROF-POINTERS HOST=0x2022dd980-TARGET=0x2022dd9c0-HOST2=0x2022dd980-TARGET2=0x2022dd9c0
+2026-11-17T15:06:19+00:00 [wk] 1/15 FAKE-ADDRESS host=0x2022dd980-fake=0x2022dd990-delta=0x10
+2026-11-17T15:06:19+00:00 [wk] 1/15 PREDECESSOR-FILLED qwords=65536-fake=0x2022dd990
+2026-11-17T15:06:19+00:00 [wk] 1/15 ZERO-HEADER-MISS rw=false-holder=false-function=false-native-executable=false-repeat=false-retry-safe=true-identity=0-hex=000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+2026-11-17T15:06:19+00:00 [wk] 1/15 CORE-RETRY reason=zero-header-miss-next-attempt=2-limit=15
+2026-11-17T15:06:20+00:00 [wk] 2/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-17T15:06:20+00:00 [wk] 2/15 SSV-BUILD k=2-n=16
+2026-11-17T15:06:20+00:00 [wk] 2/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-17T15:06:20+00:00 [wk] 2/15 SSV-BUILT duplicate-index=2
+2026-11-17T15:06:20+00:00 [wk] 2/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-17T15:06:20+00:00 [wk] 2/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-17T15:06:20+00:00 [wk] 2/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-17T15:06:20+00:00 [wk] 2/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-17T15:06:21+00:00 [wk] 2/15 ADDROF-COVERAGE chars=17701392-need=35402768-have=3200000-minSlots=4425346
+2026-11-17T15:06:21+00:00 [wk] 2/15 ADDROF-RETURNED sploithen-core-114
+2026-11-17T15:06:21+00:00 [wk] 2/15 ADDROF-POINTERS HOST=0x201870d40-TARGET=0x201870d80-HOST2=0x201870d40-TARGET2=0x201870d80
+2026-11-17T15:06:21+00:00 [wk] 2/15 TRAEGER-WACHSEN slots=4425346-bytes=35402768
+2026-11-17T15:06:21+00:00 [wk] 2/15 ADDROF-COPY chars=17701392-source-covered=false
+2026-11-17T15:06:21+00:00 [wk] 2/15 ADDROF-FAIL repeat=true-distinct=true-plausible=true-covered=false-minSlots=4425346-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-17T15:06:21+00:00 [wk] 2/15 CORE-RETRY reason=addrof-validation-next-attempt=3-limit=15
+2026-11-17T15:06:21+00:00 [wk] 3/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-17T15:06:21+00:00 [wk] 3/15 SSV-BUILD k=2-n=16
+2026-11-17T15:06:21+00:00 [wk] 3/15 SSV-BUILT duplicate-index=2
+2026-11-17T15:06:21+00:00 [wk] 3/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-17T15:06:21+00:00 [wk] 3/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-17T15:06:21+00:00 [wk] 3/15 ADDROF-PREP-BEGIN slots=4425346-bytes=35402768
+2026-11-17T15:06:22+00:00 [wk] 3/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-17T15:06:22+00:00 [wk] 3/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-17T15:06:22+00:00 [wk] 3/15 ADDROF-COPY chars=34478608-source-covered=false
+2026-11-17T15:06:22+00:00 [wk] 3/15 ADDROF-POINTERS HOST=0x201874d40-TARGET=0x201874d80-HOST2=0x201874d40-TARGET2=0x201874d80
+2026-11-17T15:06:22+00:00 [wk] 3/15 TRAEGER-WACHSEN slots=9000000-bytes=72000000
+2026-11-17T15:06:22+00:00 [wk] 3/15 ADDROF-FAIL repeat=true-distinct=true-plausible=true-covered=false-minSlots=8619650-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-17T15:06:22+00:00 [wk] 3/15 CORE-RETRY reason=addrof-validation-next-attempt=4-limit=15
+2026-11-17T15:06:23+00:00 [wk] 4/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-17T15:06:23+00:00 [wk] 4/15 SSV-BUILD k=2-n=16
+2026-11-17T15:06:23+00:00 [wk] 4/15 SSV-BUILT duplicate-index=2
+2026-11-17T15:06:23+00:00 [wk] 4/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-17T15:06:23+00:00 [wk] 4/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-17T15:06:23+00:00 [wk] 4/15 ADDROF-PREP-BEGIN slots=9000000-bytes=72000000
+2026-11-17T15:06:23+00:00 [wk] 3/15 ADDROF-COVERAGE chars=34478608-need=68957200-have=35402768-minSlots=8619650
+2026-11-17T15:06:23+00:00 [wk] 3/15 ADDROF-RETURNED sploithen-core-114
+2026-11-17T15:06:24+00:00 [wk] 4/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-17T15:06:24+00:00 [wk] 4/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-17T15:06:25+00:00 [wk] 4/15 ADDROF-COVERAGE chars=924176-need=1848336-have=72000000-minSlots=231042
+2026-11-17T15:06:25+00:00 [wk] 4/15 ADDROF-RETURNED sploithen-core-114
+2026-11-17T15:06:25+00:00 [wk] 4/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-17T15:06:25+00:00 [wk] 4/15 FAKE-ADDRESS host=0x201878dc0-fake=0x201878dd0-delta=0x10
+2026-11-17T15:06:25+00:00 [wk] 4/15 ADDROF-POINTERS HOST=0x201878dc0-TARGET=0x201878e00-HOST2=0x201878dc0-TARGET2=0x201878e00
+2026-11-17T15:06:25+00:00 [wk] 4/15 SSV-GROOM-ENTER n=16
+2026-11-17T15:06:25+00:00 [wk] 4/15 PREDECESSOR-FILLED qwords=65536-fake=0x201878dd0
+2026-11-17T15:06:25+00:00 [wk] 4/15 SSV-RETURNED-CLEARED length=327681-predecessor-cleared=true
+2026-11-17T15:06:25+00:00 [wk] 4/15 RW-CARRIER sid=0x10410-vector=0x2009df000-length=0x100-mode=0x0
+2026-11-17T15:06:25+00:00 [wk] 4/15 HOLDER cell=0x201878e00-textarea=0x201ca74e8-markerA=0x202804180-markerB=0x2028041a0
+2026-11-17T15:06:25+00:00 [wk] 4/15 JSC-PROFILE u8=0x28-u8flags=0x8-mode=0x0-obj=0x18-objflags=0x0-fn=0x1a-fnflags=0xe-nx=0x8-nxflags=0x0
+2026-11-17T15:06:25+00:00 [wk] 4/15 RW-HEADER-HEX 1004010000280800a841de010200000000f09d0002000000000100000000000000000000000000005800000000000000
+2026-11-17T15:06:25+00:00 [wk] 4/15 READ-PRIMITIVE-PASS arbitrary-read-established-firmware-offsets-asserted=none

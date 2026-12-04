@@ -1,0 +1,12 @@
+2026-11-17T14:50:33+00:00 [payload] TCP 9023 busy ([WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted) -- retrying every 10 s
+2026-11-17T14:50:33+00:00 [klog] UDP 3232 busy ([WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted) -- retrying every 10 s
+2026-11-17T14:50:33+00:00 [payload] UDP 9023 busy ([WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted) -- retrying every 10 s
+2026-11-17T14:50:33+00:00 [run] server up on 192.168.1.75:8000
+2026-11-17T14:50:55+00:00 [run] page /
+2026-11-17T14:50:57+00:00 [run] page /launch.html
+2026-11-17T14:50:57+00:00 [page] launch.html alive ?v=sploithen115&log=1&afterglow=run&mode=goldhen&payload=goldhen.bin&attempts=15&g=drain:16&g=drainsz:0x4000
+2026-11-17T14:52:17+00:00 [run] page /
+2026-11-17T14:54:27+00:00 [test] hostcrumb probe
+2026-11-17T14:54:43+00:00 [run] page /index.html
+2026-11-17T14:54:43+00:00 [run] page /go.html
+2026-11-17T14:54:43+00:00 [run] page /launch.html

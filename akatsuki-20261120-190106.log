@@ -1,0 +1,183 @@
+2026-11-20T17:49:56+00:00 [payload] TCP debug listener on 0.0.0.0:9023
+2026-11-20T17:49:56+00:00 [payload] UDP listener on 0.0.0.0:9023
+2026-11-20T17:49:56+00:00 [klog] UDP listener on 0.0.0.0:3232 -- payload printf
+2026-11-20T17:49:56+00:00 [run] server up on 192.168.1.75:8000
+2026-11-20T17:50:24+00:00 [run] page /
+2026-11-20T17:50:29+00:00 [run] page /launch.html
+2026-11-20T17:50:29+00:00 [page] launch.html alive ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T17:50:30+00:00 [st] PROOF-OK kernel-table-present  fw=14.02 missing=[] -- dump this firmware with kdump5.html and derive its table with tools/kderive.py; stage=pre_primitive
+2026-11-20T17:50:30+00:00 [st] PROOF-OK kpatch-table-present  missing=[] blob=patchset.bin (afterglow) -- build it from patches/<fw>.c, see patches/1300.c
+2026-11-20T17:50:30+00:00 [st] FW-STATUS state=14.02 webkit=assumed-13.52-identical kernel=afterglow-1402 (apm-UAF, offsets from 14.00 + shiftfit) payload=hen.bin|goldhen.bin
+2026-11-20T17:50:30+00:00 [st] PROOF-OK payload-table-present  missing=[] payload=deadhen.bin
+2026-11-20T17:50:30+00:00 [wk] 1/15 SSV-BUILT duplicate-index=2
+2026-11-20T17:50:30+00:00 [wk] 1/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T17:50:30+00:00 [st] FW-KTABLE idt_rsvd=undefined prison0=undefined rootvnode=undefined kpatch=patchset.bin (afterglow) payload=deadhen.bin src=ps4_offsets.js
+2026-11-20T17:50:30+00:00 [wk] 1/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T17:50:30+00:00 [st] WEBKIT-ATTEMPT 1/15
+2026-11-20T17:50:30+00:00 [wk] 1/15 SSV-BUILD k=2-n=512
+2026-11-20T17:50:30+00:00 [wk] 1/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T17:50:30+00:00 [st] FW 14.02
+2026-11-20T17:50:30+00:00 [ui] jb-g loaded ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T17:50:30+00:00 [st] BUILD jb=skipjb2 base=ef1670a
+2026-11-20T17:50:30+00:00 [wk] 1/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T17:50:30+00:00 [wk] 1/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-20T17:50:31+00:00 [wk] 1/15 ADDROF-COVERAGE chars=924176-need=1848336-have=3200000-minSlots=231042
+2026-11-20T17:50:31+00:00 [wk] 1/15 FAKE-ADDRESS host=0x201dc5b00-fake=0x201dc5b10-delta=0x10
+2026-11-20T17:50:31+00:00 [wk] 1/15 RW-CARRIER sid=0x10800-vector=0x200cf6300-length=0x100-mode=0x0
+2026-11-20T17:50:31+00:00 [wk] 1/15 RW-HEADER-HEX 0008010000280800a8418f01020000000063cf0002000000000100000000000000000000000000005800000000000000
+2026-11-20T17:50:31+00:00 [st] PRIMITIVE-OK
+2026-11-20T17:50:31+00:00 [wk] 1/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T17:50:31+00:00 [wk] 1/15 SSV-GROOM-ENTER n=512
+2026-11-20T17:50:31+00:00 [wk] 1/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T17:50:31+00:00 [wk] 1/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-20T17:50:31+00:00 [wk] 1/15 SSV-RETURNED-CLEARED length=327681-predecessor-cleared=true
+2026-11-20T17:50:31+00:00 [wk] 1/15 READ-PRIMITIVE-PASS arbitrary-read-established-firmware-offsets-asserted=none
+2026-11-20T17:50:31+00:00 [st] PAIR-STATUS state=disabled promoted=false   (promotion off: the 137 MB stays pinned)
+2026-11-20T17:50:31+00:00 [st] AG-HANDOFF afterglow module pre-loaded, handing off
+2026-11-20T17:50:32+00:00 [st] AG afterglow -- supplied raw13 chain, rebuilt DeadHEN for PS4 14.02
+2026-11-20T17:50:32+00:00 [pre] params ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T17:50:32+00:00 [st] AG [pre] params ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T17:50:32+00:00 [st] PROOF-OK module-bases-0x4000-aligned
+2026-11-20T17:50:32+00:00 [st] PROOF-OK syscall-page-needs-stub
+2026-11-20T17:50:32+00:00 [st] PROOF-OK gadget-table-fits-module  15/15
+2026-11-20T17:50:32+00:00 [wk] 1/15 PREDECESSOR-FILLED qwords=65536-fake=0x201dc5b10
+2026-11-20T17:50:32+00:00 [wk] 1/15 ADDROF-POINTERS HOST=0x201dc5b00-TARGET=0x201dc5b40-HOST2=0x201dc5b00-TARGET2=0x201dc5b40
+2026-11-20T17:50:32+00:00 [st] BASES webkit=822c74000 libkernel=820b54000
+2026-11-20T17:50:32+00:00 [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-20T17:50:32+00:00 afterglow -- supplied raw13 chain, rebuilt DeadHEN for PS4 14.02
+2026-11-20T17:50:32+00:00 [wk] 1/15 JSC-PROFILE u8=0x28-u8flags=0x8-mode=0x0-obj=0x18-objflags=0x0-fn=0x1a-fnflags=0xe-nx=0x8-nxflags=0x0
+2026-11-20T17:50:32+00:00 [st] AG [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-20T17:50:32+00:00 [wk] 1/15 HOLDER cell=0x201dc5b40-textarea=0x2018722c8-markerA=0x2017f83e0-markerB=0x2017f8400
+2026-11-20T17:50:32+00:00 [st] AG [DeadHEN] 14.02 startup options 0x39
+2026-11-20T17:50:32+00:00 [DeadHEN] 14.02 startup options 0x39
+2026-11-20T17:50:32+00:00 [st] AG [pre] 298776 bytes ready for PS4 14.02
+2026-11-20T17:50:32+00:00 [pre] 298776 bytes ready for PS4 14.02
+2026-11-20T17:50:32+00:00 [st] AG   pinned to core 6 of [6,7]
+2026-11-20T17:50:32+00:00   pinned to core 6 of [6,7]
+2026-11-20T17:50:32+00:00 [st] AG [1] firing first take ...
+2026-11-20T17:50:32+00:00 [1] firing first take ...
+2026-11-20T17:50:32+00:00 [st] AG     rop stack takes 70 calls per entry
+2026-11-20T17:50:32+00:00     rop stack takes 70 calls per entry
+2026-11-20T17:50:32+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T17:50:32+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T17:50:32+00:00 [st] AG [1] take returned -1, scanning 16384 bytes
+2026-11-20T17:50:32+00:00 [1] take returned -1, scanning 16384 bytes
+2026-11-20T17:50:32+00:00 [st] AG [1] leak: queue=-1 sprays=126 anchor=0xffffffff9ea96c30 (both readings agree)
+2026-11-20T17:50:32+00:00 [1] leak: queue=-1 sprays=126 anchor=0xffffffff9ea96c30 (both readings agree)
+2026-11-20T17:50:32+00:00 [st] AG     base 0xffffffff9e9b0000
+2026-11-20T17:50:32+00:00     base 0xffffffff9e9b0000
+2026-11-20T17:50:32+00:00 [st] STUBS seeded=0 scanned=24
+2026-11-20T17:50:32+00:00 [st] AG     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-20T17:50:32+00:00 [1b] gadget scan: chain=-1
+2026-11-20T17:50:32+00:00 [st] AG [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-20T17:50:32+00:00 [st] HX1400-LIBKERNEL-ALIGN adjust=0x3d80 base=820b54000
+2026-11-20T17:50:32+00:00 [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-20T17:50:32+00:00 [st] AG [3a] walking 46 of 420 entries, 137 mapped
+2026-11-20T17:50:32+00:00 [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-20T17:50:32+00:00 [3a] walking 46 of 420 entries, 137 mapped
+2026-11-20T17:50:33+00:00 [st] AG [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-20T17:50:33+00:00 [st] AG [3] chain=-1 file=0xffff9e0c071d8340 ops=0xffffffffa042c4f8
+2026-11-20T17:50:33+00:00 [4] mapping 44 at 0xffff9e0c2ca68600 rights=0x5 ceiling=0x15
+2026-11-20T17:50:33+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T17:50:33+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T17:50:33+00:00 [st] AG [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-20T17:50:33+00:00 [st] AG [6] kernel patched, rwx is open -- 4 shots used
+2026-11-20T17:50:33+00:00 [st] AG [4] mapping 44 at 0xffff9e0c2ca68600 rights=0x5 ceiling=0x15
+2026-11-20T17:50:33+00:00     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-20T17:50:33+00:00 [st] AG [1b] gadget scan: chain=-1
+2026-11-20T17:50:33+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T17:50:33+00:00 [st] AG [9] jailbroken, uid 0
+2026-11-20T17:50:33+00:00 [10] kernel interface is live -- 220 handles held open
+2026-11-20T17:50:33+00:00 [st] AG [t] reading the padding at 0xffffffff9f4ea400
+2026-11-20T17:50:33+00:00 [t] looking for the device table across 220 handles
+2026-11-20T17:50:34+00:00 [t] 220 of 220 handles on the copy
+2026-11-20T17:50:34+00:00 [st] AG [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-20T17:50:34+00:00 [st] AG [8] 15 of 15 kernel patches in place
+2026-11-20T17:50:34+00:00 [st] AG [t] all 220 handles are on the copy
+2026-11-20T17:50:34+00:00 [t] all 220 handles are on the copy
+2026-11-20T17:50:34+00:00 [st] AG [DeadHEN] 14.02 startup options 0x39
+2026-11-20T17:50:34+00:00 [p] 14.02 kernel patchset applied
+2026-11-20T17:50:34+00:00 [st] AG [p] entry page executes in ring 3, loading payload
+2026-11-20T17:50:34+00:00 [p] entry page executes in ring 3, loading payload
+2026-11-20T17:50:34+00:00 [st] AG [5] widen and hook: -1
+2026-11-20T17:50:34+00:00 [5] widen and hook: -1
+2026-11-20T17:50:34+00:00 [st] AG handles defused -- this page may close
+2026-11-20T17:50:34+00:00 [t] 4 of 4 queues on the copy
+2026-11-20T17:50:34+00:00 [p] Attempting to load deadhen.bin
+2026-11-20T17:50:34+00:00 [DeadHEN] 14.02 startup options 0x39
+2026-11-20T17:50:34+00:00 [st] AG [10] kernel interface is live -- 220 handles held open
+2026-11-20T17:50:34+00:00 [t] reading the padding at 0xffffffff9f4ea400
+2026-11-20T17:50:34+00:00 [8] 15 of 15 kernel patches in place
+2026-11-20T17:50:34+00:00 [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-20T17:50:34+00:00 [st] AG [p] Attempting to load deadhen.bin
+2026-11-20T17:50:34+00:00 [st] AG [p] 14.02 kernel patchset applied
+2026-11-20T17:50:34+00:00 [st] AG [t] looking for the device table across 220 handles
+2026-11-20T17:50:34+00:00 [st] AG [t] 4 of 4 queues on the copy
+2026-11-20T17:50:34+00:00 [st] AG [7] gate is live, thread 0xffff9e0c07b3e6f0
+2026-11-20T17:50:34+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T17:50:34+00:00 handles defused -- this page may close
+2026-11-20T17:50:34+00:00 [st] AG [t] 220 of 220 handles on the copy
+2026-11-20T17:50:34+00:00 [9] jailbroken, uid 0
+2026-11-20T17:50:34+00:00 [st] AG [t] note lists emptied on 4 of 4 queues
+2026-11-20T17:50:34+00:00 [6] kernel patched, rwx is open -- 4 shots used
+2026-11-20T17:50:34+00:00 [t] it holds 0x0000000000000000
+2026-11-20T17:50:34+00:00 [3] chain=-1 file=0xffff9e0c071d8340 ops=0xffffffffa042c4f8
+2026-11-20T17:50:34+00:00 [t] note lists emptied on 4 of 4 queues
+2026-11-20T17:50:34+00:00 [st] AG [t] it holds 0x0000000000000000
+2026-11-20T17:50:34+00:00 [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-20T17:50:35+00:00 [7] gate is live, thread 0xffff9e0c07b3e6f0
+2026-11-20T17:50:35+00:00 [st] AG [p] payload copied and verified, starting thread
+2026-11-20T17:50:35+00:00 [p] payload copied and verified, starting thread
+2026-11-20T17:50:35+00:00 [st] AG [p] pthread_create at 0x0000000820b6d4d0 = libkernel +0x194d0
+2026-11-20T17:50:35+00:00 [p] pthread_create at 0x0000000820b6d4d0 = libkernel +0x194d0
+2026-11-20T17:50:35+00:00 [p] 298776 bytes at 0x0000000204700000, thread rc=0 -- running
+2026-11-20T17:50:35+00:00 [st] AG [p] deadhen.bin thread started; startup stages follow in the log
+2026-11-20T17:50:35+00:00 [p] deadhen.bin thread started; startup stages follow in the log
+2026-11-20T17:50:35+00:00 [st] AG ========================================
+2026-11-20T17:50:35+00:00 ========================================
+2026-11-20T17:50:35+00:00 [st] AG   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-20T17:50:35+00:00   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-20T17:50:35+00:00 [st] AG   Patches: 15/15
+2026-11-20T17:50:35+00:00   Patches: 15/15
+2026-11-20T17:50:35+00:00 [st] AG   Payload: deadhen.bin
+2026-11-20T17:50:35+00:00   Payload: deadhen.bin
+2026-11-20T17:50:35+00:00 [st] AG ========================================
+2026-11-20T17:50:35+00:00 ========================================
+2026-11-20T17:50:36+00:00 [st] AG [DeadHEN] kernel/shell patches value=0x0
+2026-11-20T17:50:36+00:00 [DeadHEN] kernel/shell patches value=0x0
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] start 0x39 g0x1f
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] scaf ini=-17 ln=-17
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu: waiting for SceShellUI
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu proc=ffff9e0c072016d0
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu fb scan=0 pcb=0 tab=0 mod=0
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu pr m=0 off=8e430 tcb=88a2ef8a0 f=88304ae20
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu tls hit=8e430 fsb=88304ae20
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu ctx mono=8073c0000 fsb=88304ae20 k=83a384000
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu TLS=88304ae20 libkernel=83a384000
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu image=9a0000000 span=d0000
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu arena=900000000
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] FTP mapped=9c0000000 span=10000
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] binloader mapped=9d0000000 span=10000
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu native code writer installed
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu nw td=ffff9e0c07855640 pcb=ffffff8071febb80 rip=ffffffff9ebe0db5 rsp=ffffff8071feb958 r0
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu seed td=ffff9e0c07855640 pcb=ffffff8071febb80 fs=88304ae20 rb=88304ae20 h0=88304ae20
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu gate released rip=ffffffff9ebe0db5 rsp=ffffff8071feb958
+2026-11-20T17:50:36+00:00 [st] AG [DeadHEN] menu process value=0x1
+2026-11-20T17:50:36+00:00 [DeadHEN] menu process value=0x1
+2026-11-20T17:50:36+00:00 [st] AG [p] 298776 bytes at 0x0000000204700000, thread rc=0 -- running
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu custom tools: 32 actions result=0
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] menu startup result: 0
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] FTP phase=4 result=3 import=0 listener=-1 active=0
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] ready 0x4
+2026-11-20T17:50:36+00:00 [klog] DeadHEN V1.0.0 loaded, Coded by ItsSploited-IDntUseModz
+2026-11-20T17:50:36+00:00 [klog] [DeadHEN] ftp sup
+2026-11-20T17:50:37+00:00 [st] AG [DeadHEN] startup complete value=0x4
+2026-11-20T17:50:37+00:00 [DeadHEN] Binloader result=0x3 phase=4 operation=3
+2026-11-20T17:50:37+00:00 [DeadHEN] startup complete value=0x4
+2026-11-20T17:50:37+00:00 [st] AG DeadHEN V1.0.0 loaded, Coded by ItsSploited-IDntUseModz
+2026-11-20T17:50:37+00:00 DeadHEN V1.0.0 loaded, Coded by ItsSploited-IDntUseModz
+2026-11-20T17:50:37+00:00 [st] AG [DeadHEN] optional startup warnings 0x4
+2026-11-20T17:50:37+00:00 [DeadHEN] optional startup warnings 0x4
+2026-11-20T17:50:38+00:00 [st] AG [DeadHEN] FTP result=0x3 phase=4 operation=3
+2026-11-20T17:50:38+00:00 [DeadHEN] FTP result=0x3 phase=4 operation=3
+2026-11-20T17:50:38+00:00 [st] AG [DeadHEN] Binloader result=0x3 phase=4 operation=3

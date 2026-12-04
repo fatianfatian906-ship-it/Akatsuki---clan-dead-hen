@@ -1,0 +1,511 @@
+2026-11-20T03:24:08+00:00 [payload] TCP debug listener on 0.0.0.0:9023
+2026-11-20T03:24:08+00:00 [payload] UDP listener on 0.0.0.0:9023
+2026-11-20T03:24:08+00:00 [klog] UDP listener on 0.0.0.0:3232 -- payload printf
+2026-11-20T03:24:08+00:00 [run] server up on 192.168.1.75:8000
+2026-11-20T03:24:10+00:00 [run] page /
+2026-11-20T03:25:08+00:00 [run] page /
+2026-11-20T03:25:10+00:00 [run] page /launch.html
+2026-11-20T03:25:11+00:00 [page] launch.html alive ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T03:25:11+00:00 [ui] jb-g loaded ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T03:25:11+00:00 [st] BUILD jb=skipjb2 base=ef1670a
+2026-11-20T03:25:11+00:00 [st] FW 14.02
+2026-11-20T03:25:11+00:00 [st] PROOF-OK kernel-table-present  fw=14.02 missing=[] -- dump this firmware with kdump5.html and derive its table with tools/kderive.py; stage=pre_primitive
+2026-11-20T03:25:11+00:00 [st] PROOF-OK kpatch-table-present  missing=[] blob=patchset.bin (afterglow) -- build it from patches/<fw>.c, see patches/1300.c
+2026-11-20T03:25:11+00:00 [st] PROOF-OK payload-table-present  missing=[] payload=deadhen.bin
+2026-11-20T03:25:11+00:00 [st] FW-STATUS state=14.02 webkit=assumed-13.52-identical kernel=afterglow-1402 (apm-UAF, offsets from 14.00 + shiftfit) payload=hen.bin|goldhen.bin
+2026-11-20T03:25:11+00:00 [st] FW-KTABLE idt_rsvd=undefined prison0=undefined rootvnode=undefined kpatch=patchset.bin (afterglow) payload=deadhen.bin src=ps4_offsets.js
+2026-11-20T03:25:11+00:00 [wk] 1/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:25:11+00:00 [st] WEBKIT-ATTEMPT 1/15
+2026-11-20T03:25:11+00:00 [wk] 1/15 SSV-BUILD k=2-n=512
+2026-11-20T03:25:11+00:00 [wk] 1/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:25:11+00:00 [wk] 1/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:25:11+00:00 [wk] 1/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:25:11+00:00 [wk] 1/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-20T03:25:11+00:00 [wk] 1/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:25:11+00:00 [wk] 1/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:25:11+00:00 [wk] 1/15 ADDROF-COVERAGE chars=924176-need=1848336-have=3200000-minSlots=231042
+2026-11-20T03:25:11+00:00 [wk] 1/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:25:11+00:00 [wk] 1/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-20T03:25:11+00:00 [wk] 1/15 ADDROF-POINTERS HOST=0x201dc9b00-TARGET=0x201dc9b40-HOST2=0x201dc9b00-TARGET2=0x201dc9b40
+2026-11-20T03:25:11+00:00 [wk] 1/15 FAKE-ADDRESS host=0x201dc9b00-fake=0x201dc9b10-delta=0x10
+2026-11-20T03:25:11+00:00 [wk] 1/15 SSV-GROOM-ENTER n=512
+2026-11-20T03:25:11+00:00 [wk] 1/15 PREDECESSOR-FILLED qwords=65536-fake=0x201dc9b10
+2026-11-20T03:25:11+00:00 [wk] 1/15 SSV-PLACEMENT-MISS TypeError:Unable to deserialize data.
+2026-11-20T03:25:11+00:00 [st] SSV-PLACEMENT-MISS [1] TypeError:Unable to deserialize data.
+2026-11-20T03:25:11+00:00 [wk] 1/15 CORE-RETRY reason=placement-throw-next-attempt=2-limit=15
+2026-11-20T03:25:12+00:00 [wk] 2/15 SSV-BUILD k=2-n=512
+2026-11-20T03:25:12+00:00 [wk] 2/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:25:12+00:00 [st] WEBKIT-ATTEMPT 2/15
+2026-11-20T03:25:12+00:00 [wk] 2/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:25:12+00:00 [wk] 2/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:25:12+00:00 [wk] 2/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:25:12+00:00 [wk] 2/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-20T03:25:12+00:00 [wk] 2/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:25:12+00:00 [wk] 2/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:25:12+00:00 [wk] 2/15 ADDROF-COVERAGE chars=17701392-need=35402768-have=3200000-minSlots=4425346
+2026-11-20T03:25:12+00:00 [wk] 2/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:25:12+00:00 [wk] 2/15 ADDROF-COPY chars=17701392-source-covered=false
+2026-11-20T03:25:12+00:00 [wk] 2/15 ADDROF-POINTERS HOST=0x201820d80-TARGET=0x201820dc0-HOST2=0x201820d80-TARGET2=0x201820dc0
+2026-11-20T03:25:12+00:00 [wk] 2/15 TRAEGER-WACHSEN slots=4425346-bytes=35402768
+2026-11-20T03:25:12+00:00 [wk] 2/15 ADDROF-FAIL repeat=true-distinct=true-plausible=true-covered=false-minSlots=4425346-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-20T03:25:12+00:00 [st] ADDROF-FAIL [2] repeat=true-distinct=true-plausible=true-covered=false-minSlots=4425346-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-20T03:25:12+00:00 [wk] 2/15 CORE-RETRY reason=addrof-validation-next-attempt=3-limit=15
+2026-11-20T03:25:13+00:00 [wk] 3/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:25:13+00:00 [st] WEBKIT-ATTEMPT 3/15
+2026-11-20T03:25:13+00:00 [wk] 3/15 SSV-BUILD k=2-n=512
+2026-11-20T03:25:13+00:00 [wk] 3/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:25:13+00:00 [wk] 3/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:25:13+00:00 [wk] 3/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:25:13+00:00 [wk] 3/15 ADDROF-PREP-BEGIN slots=4425346-bytes=35402768
+2026-11-20T03:25:14+00:00 [wk] 3/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:25:14+00:00 [wk] 3/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:25:14+00:00 [wk] 3/15 ADDROF-COVERAGE chars=34478608-need=68957200-have=35402768-minSlots=8619650
+2026-11-20T03:25:14+00:00 [wk] 3/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:25:14+00:00 [wk] 3/15 ADDROF-POINTERS HOST=0x201decd80-TARGET=0x201decdc0-HOST2=0x201decd80-TARGET2=0x201decdc0
+2026-11-20T03:25:14+00:00 [wk] 3/15 ADDROF-COPY chars=34478608-source-covered=false
+2026-11-20T03:25:14+00:00 [wk] 3/15 TRAEGER-WACHSEN slots=9000000-bytes=72000000
+2026-11-20T03:25:14+00:00 [wk] 3/15 ADDROF-FAIL repeat=true-distinct=true-plausible=true-covered=false-minSlots=8619650-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-20T03:25:14+00:00 [st] ADDROF-FAIL [3] repeat=true-distinct=true-plausible=true-covered=false-minSlots=8619650-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-20T03:25:14+00:00 [wk] 3/15 CORE-RETRY reason=addrof-validation-next-attempt=4-limit=15
+2026-11-20T03:25:15+00:00 [wk] 4/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:25:15+00:00 [st] WEBKIT-ATTEMPT 4/15
+2026-11-20T03:25:15+00:00 [wk] 4/15 SSV-BUILD k=2-n=512
+2026-11-20T03:25:15+00:00 [wk] 4/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:25:15+00:00 [wk] 4/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:25:15+00:00 [wk] 4/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:25:15+00:00 [wk] 4/15 ADDROF-PREP-BEGIN slots=9000000-bytes=72000000
+2026-11-20T03:25:16+00:00 [wk] 4/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:25:16+00:00 [wk] 4/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:25:16+00:00 [wk] 4/15 ADDROF-COVERAGE chars=924176-need=1848336-have=72000000-minSlots=231042
+2026-11-20T03:25:16+00:00 [wk] 4/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:25:16+00:00 [wk] 4/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-20T03:25:16+00:00 [wk] 4/15 ADDROF-POINTERS HOST=0x2019a4d80-TARGET=0x2019a4dc0-HOST2=0x2019a4d80-TARGET2=0x2019a4dc0
+2026-11-20T03:25:16+00:00 [wk] 4/15 FAKE-ADDRESS host=0x2019a4d80-fake=0x2019a4d90-delta=0x10
+2026-11-20T03:25:16+00:00 [wk] 4/15 SSV-GROOM-ENTER n=512
+2026-11-20T03:25:16+00:00 [wk] 4/15 PREDECESSOR-FILLED qwords=65536-fake=0x2019a4d90
+2026-11-20T03:25:16+00:00 [wk] 4/15 SSV-PLACEMENT-MISS TypeError:Unable to deserialize data.
+2026-11-20T03:25:16+00:00 [st] SSV-PLACEMENT-MISS [4] TypeError:Unable to deserialize data.
+2026-11-20T03:25:16+00:00 [wk] 4/15 CORE-RETRY reason=placement-throw-next-attempt=5-limit=15
+2026-11-20T03:25:17+00:00 [wk] 5/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:25:17+00:00 [st] WEBKIT-ATTEMPT 5/15
+2026-11-20T03:25:17+00:00 [wk] 5/15 SSV-BUILD k=2-n=512
+2026-11-20T03:25:17+00:00 [wk] 5/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:25:17+00:00 [wk] 5/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:25:17+00:00 [wk] 5/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:25:17+00:00 [wk] 5/15 ADDROF-PREP-BEGIN slots=9000000-bytes=72000000
+2026-11-20T03:25:18+00:00 [wk] 5/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:25:18+00:00 [wk] 5/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:25:19+00:00 [wk] 5/15 ADDROF-COVERAGE chars=924176-need=1848336-have=72000000-minSlots=231042
+2026-11-20T03:25:19+00:00 [wk] 5/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:25:19+00:00 [wk] 5/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-20T03:25:19+00:00 [wk] 5/15 ADDROF-POINTERS HOST=0x2019a4d80-TARGET=0x2019a4dc0-HOST2=0x2019a4d80-TARGET2=0x2019a4dc0
+2026-11-20T03:25:19+00:00 [wk] 5/15 SSV-GROOM-ENTER n=512
+2026-11-20T03:25:19+00:00 [wk] 5/15 FAKE-ADDRESS host=0x2019a4d80-fake=0x2019a4d90-delta=0x10
+2026-11-20T03:25:19+00:00 [wk] 5/15 PREDECESSOR-FILLED qwords=65536-fake=0x2019a4d90
+2026-11-20T03:25:19+00:00 [wk] 5/15 SSV-RETURNED-CLEARED length=327681-predecessor-cleared=true
+2026-11-20T03:25:19+00:00 [wk] 5/15 RW-CARRIER sid=0x10640-vector=0x2010e1300-length=0x100-mode=0x0
+2026-11-20T03:25:19+00:00 [wk] 5/15 HOLDER cell=0x2019a4dc0-textarea=0x2018aa408-markerA=0x20410c160-markerB=0x20410c1a0
+2026-11-20T03:25:19+00:00 [wk] 5/15 JSC-PROFILE u8=0x28-u8flags=0x8-mode=0x0-obj=0x18-objflags=0x0-fn=0x1a-fnflags=0xe-nx=0x8-nxflags=0x0
+2026-11-20T03:25:19+00:00 [wk] 5/15 READ-PRIMITIVE-PASS arbitrary-read-established-firmware-offsets-asserted=none
+2026-11-20T03:25:19+00:00 [wk] 5/15 RW-HEADER-HEX 4006010000280800a8418f010200000000130e0102000000000100000000000000000000000000005800000000000000
+2026-11-20T03:25:19+00:00 [st] PAIR-STATUS state=disabled promoted=false   (promotion off: the 137 MB stays pinned)
+2026-11-20T03:25:19+00:00 [st] PRIMITIVE-OK
+2026-11-20T03:25:19+00:00 [st] HX1400-LIBKERNEL-ALIGN adjust=0x3d80 base=82ead0000
+2026-11-20T03:25:19+00:00 [st] BASES webkit=823908000 libkernel=82ead0000
+2026-11-20T03:25:19+00:00 [st] PROOF-OK module-bases-0x4000-aligned
+2026-11-20T03:25:19+00:00 [st] PROOF-OK gadget-table-fits-module  15/15
+2026-11-20T03:25:19+00:00 [st] STUBS seeded=0 scanned=24
+2026-11-20T03:25:19+00:00 [st] PROOF-OK syscall-page-needs-stub
+2026-11-20T03:25:19+00:00 [st] AG-HANDOFF afterglow module pre-loaded, handing off
+2026-11-20T03:25:19+00:00 [st] AG [pre] params ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T03:25:19+00:00 [pre] params ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T03:25:19+00:00 [st] AG [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-20T03:25:19+00:00 [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-20T03:25:19+00:00 [st] AG afterglow -- supplied raw13 chain, rebuilt DeadHEN for PS4 14.02
+2026-11-20T03:25:19+00:00 afterglow -- supplied raw13 chain, rebuilt DeadHEN for PS4 14.02
+2026-11-20T03:25:19+00:00 [st] AG [DeadHEN] 14.02 startup options 0x39
+2026-11-20T03:25:19+00:00 [DeadHEN] 14.02 startup options 0x39
+2026-11-20T03:25:19+00:00 [st] AG [pre] 298776 bytes ready for PS4 14.02
+2026-11-20T03:25:19+00:00 [pre] 298776 bytes ready for PS4 14.02
+2026-11-20T03:25:19+00:00 [st] AG   pinned to core 6 of [6,7]
+2026-11-20T03:25:19+00:00   pinned to core 6 of [6,7]
+2026-11-20T03:25:19+00:00 [st] AG [1] firing first take ...
+2026-11-20T03:25:19+00:00 [1] firing first take ...
+2026-11-20T03:25:19+00:00 [st] AG     rop stack takes 70 calls per entry
+2026-11-20T03:25:19+00:00     rop stack takes 70 calls per entry
+2026-11-20T03:25:19+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:25:19+00:00 [st] AG [1] take returned -1, scanning 16384 bytes
+2026-11-20T03:25:19+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:25:19+00:00 [1] take returned -1, scanning 16384 bytes
+2026-11-20T03:25:19+00:00 [st] AG [1] leak: queue=-1 sprays=126 anchor=0xffffffffa127ec30 (both readings agree)
+2026-11-20T03:25:19+00:00 [1] leak: queue=-1 sprays=126 anchor=0xffffffffa127ec30 (both readings agree)
+2026-11-20T03:25:19+00:00 [st] AG     base 0xffffffffa1198000
+2026-11-20T03:25:19+00:00     base 0xffffffffa1198000
+2026-11-20T03:25:19+00:00 [st] AG     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:25:19+00:00     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:25:19+00:00 [st] AG [1b] gadget scan: chain=-1
+2026-11-20T03:25:19+00:00 [1b] gadget scan: chain=-1
+2026-11-20T03:25:19+00:00 [st] AG [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-20T03:25:19+00:00 [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-20T03:25:19+00:00 [st] AG [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-20T03:25:19+00:00 [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-20T03:25:19+00:00 [st] AG [3a] walking 59 of 420 entries, 136 mapped
+2026-11-20T03:25:19+00:00 [3a] walking 59 of 420 entries, 136 mapped
+2026-11-20T03:25:20+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:25:20+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:25:20+00:00 [st] AG [3] chain=-1 file=0xffff8ec04d728e38 ops=0xffffffffa2c144f8
+2026-11-20T03:25:20+00:00 [3] chain=-1 file=0xffff8ec04d728e38 ops=0xffffffffa2c144f8
+2026-11-20T03:25:20+00:00 [st] AG [4] mapping 57 at 0xffff8ec00d56ed00 rights=0x5 ceiling=0x15
+2026-11-20T03:25:20+00:00 [4] mapping 57 at 0xffff8ec00d56ed00 rights=0x5 ceiling=0x15
+2026-11-20T03:25:20+00:00 [st] AG     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:25:20+00:00     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:25:20+00:00 [st] AG [5] widen and hook: -1
+2026-11-20T03:25:20+00:00 [5] widen and hook: -1
+2026-11-20T03:25:20+00:00 [st] AG [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-20T03:25:20+00:00 [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-20T03:25:20+00:00 [st] AG [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-20T03:25:20+00:00 [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-20T03:25:20+00:00 [st] AG [6] kernel patched, rwx is open -- 4 shots used
+2026-11-20T03:25:20+00:00 [6] kernel patched, rwx is open -- 4 shots used
+2026-11-20T03:25:20+00:00 [st] AG [7] gate is live, thread 0xffff8ec04cbdd640
+2026-11-20T03:25:20+00:00 [7] gate is live, thread 0xffff8ec04cbdd640
+2026-11-20T03:25:20+00:00 [st] AG [8] 15 of 15 kernel patches in place
+2026-11-20T03:25:20+00:00 [8] 15 of 15 kernel patches in place
+2026-11-20T03:25:20+00:00 [st] AG [9] jailbroken, uid 0
+2026-11-20T03:25:20+00:00 [9] jailbroken, uid 0
+2026-11-20T03:25:20+00:00 [st] AG [10] kernel interface is live -- 220 handles held open
+2026-11-20T03:25:20+00:00 [10] kernel interface is live -- 220 handles held open
+2026-11-20T03:25:20+00:00 [st] AG [t] reading the padding at 0xffffffffa1cd2400
+2026-11-20T03:25:20+00:00 [t] reading the padding at 0xffffffffa1cd2400
+2026-11-20T03:25:20+00:00 [st] AG [t] it holds 0x0000000000000000
+2026-11-20T03:25:20+00:00 [t] it holds 0x0000000000000000
+2026-11-20T03:25:20+00:00 [st] AG [t] looking for the device table across 220 handles
+2026-11-20T03:25:20+00:00 [t] looking for the device table across 220 handles
+2026-11-20T03:25:20+00:00 [st] AG [t] 220 of 220 handles on the copy
+2026-11-20T03:25:20+00:00 [t] 220 of 220 handles on the copy
+2026-11-20T03:25:20+00:00 [st] AG [t] 4 of 4 queues on the copy
+2026-11-20T03:25:20+00:00 [t] 4 of 4 queues on the copy
+2026-11-20T03:25:20+00:00 [st] AG [t] note lists emptied on 4 of 4 queues
+2026-11-20T03:25:20+00:00 [t] note lists emptied on 4 of 4 queues
+2026-11-20T03:25:20+00:00 [st] AG [t] all 220 handles are on the copy
+2026-11-20T03:25:20+00:00 [t] all 220 handles are on the copy
+2026-11-20T03:25:20+00:00 [st] AG handles defused -- this page may close
+2026-11-20T03:25:20+00:00 handles defused -- this page may close
+2026-11-20T03:25:20+00:00 [st] AG [p] Attempting to load deadhen.bin
+2026-11-20T03:25:20+00:00 [p] Attempting to load deadhen.bin
+2026-11-20T03:25:20+00:00 [st] AG [DeadHEN] 14.02 startup options 0x39
+2026-11-20T03:25:20+00:00 [DeadHEN] 14.02 startup options 0x39
+2026-11-20T03:25:20+00:00 [st] AG [p] 14.02 kernel patchset applied
+2026-11-20T03:25:20+00:00 [p] 14.02 kernel patchset applied
+2026-11-20T03:25:20+00:00 [st] AG [p] entry page executes in ring 3, loading payload
+2026-11-20T03:25:20+00:00 [p] entry page executes in ring 3, loading payload
+2026-11-20T03:25:22+00:00 [st] AG [p] payload copied and verified, starting thread
+2026-11-20T03:25:22+00:00 [p] payload copied and verified, starting thread
+2026-11-20T03:25:22+00:00 [st] AG [p] pthread_create at 0x000000082eae94d0 = libkernel +0x194d0
+2026-11-20T03:25:22+00:00 [p] pthread_create at 0x000000082eae94d0 = libkernel +0x194d0
+2026-11-20T03:25:22+00:00 [st] AG [p] 298776 bytes at 0x0000000200aa4000, thread rc=0 -- running
+2026-11-20T03:25:22+00:00 [p] 298776 bytes at 0x0000000200aa4000, thread rc=0 -- running
+2026-11-20T03:25:22+00:00 [st] AG [p] deadhen.bin thread started; startup stages follow in the log
+2026-11-20T03:25:22+00:00 [p] deadhen.bin thread started; startup stages follow in the log
+2026-11-20T03:25:22+00:00 [st] AG ========================================
+2026-11-20T03:25:22+00:00 ========================================
+2026-11-20T03:25:22+00:00 [st] AG   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-20T03:25:22+00:00   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-20T03:25:22+00:00 [st] AG   Patches: 15/15
+2026-11-20T03:25:22+00:00   Patches: 15/15
+2026-11-20T03:25:22+00:00 [st] AG   Payload: deadhen.bin
+2026-11-20T03:25:22+00:00   Payload: deadhen.bin
+2026-11-20T03:25:22+00:00 ========================================
+2026-11-20T03:25:22+00:00 [st] AG ========================================
+2026-11-20T03:25:22+00:00 [st] AG [DeadHEN] ShellCore patches value=0x0
+2026-11-20T03:25:22+00:00 [DeadHEN] ShellCore patches value=0x0
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] start 0x39 g0x1f
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] scaf ini=104 ln=-17
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu: waiting for SceShellUI
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu proc=ffff8ec007006238
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu fb scan=0 pcb=0 tab=0 mod=0
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu pr m=0 off=8e430 tcb=889d7f8e0 f=889d906c0
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu tls hit=8e430 fsb=889d906c0
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu ctx mono=8099b4000 fsb=889d906c0 k=833e58000
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu TLS=889d906c0 libkernel=833e58000
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu image=9a0000000 span=d0000
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu arena=900000000
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] FTP mapped=9c0000000 span=10000
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] binloader mapped=9d0000000 span=10000
+2026-11-20T03:25:22+00:00 [klog] [DeadHEN] menu native code writer installed
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] menu nw td=ffff8ec04ca10590 pcb=ffffff807988bb80 rip=ffffffffa135abc0 rsp=ffffff807988baa8 r0
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] menu seed td=ffff8ec04ca10590 pcb=ffffff807988bb80 fs=889d906c0 rb=889d906c0 h0=889d906c0
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] menu gate released rip=ffffffffa13c8db5 rsp=ffffff807988b9e8
+2026-11-20T03:25:23+00:00 [st] AG [DeadHEN] menu process value=0x1
+2026-11-20T03:25:23+00:00 [DeadHEN] menu process value=0x1
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] menu custom tools: 32 actions result=0
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] menu settings hooks: installed (init=8 writes=136)
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] menu startup result: 0
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] FTP phase=4 result=3 import=0 listener=-1 active=0
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] binloader phase=4 result=3 import=0 listener=-1 active=0
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] ready 0x4
+2026-11-20T03:25:23+00:00 [klog] DeadHEN V1.0.0 loaded, Coded by ItsSploited-IDntUseModz
+2026-11-20T03:25:23+00:00 [klog] [DeadHEN] ftp sup
+2026-11-20T03:25:23+00:00 [st] AG [DeadHEN] FTP result=0x3 phase=4 operation=3
+2026-11-20T03:25:23+00:00 [DeadHEN] FTP result=0x3 phase=4 operation=3
+2026-11-20T03:25:23+00:00 [st] AG [DeadHEN] Binloader result=0x3 phase=4 operation=3
+2026-11-20T03:25:23+00:00 [DeadHEN] Binloader result=0x3 phase=4 operation=3
+2026-11-20T03:25:23+00:00 [st] AG [DeadHEN] startup complete value=0x4
+2026-11-20T03:25:23+00:00 [DeadHEN] startup complete value=0x4
+2026-11-20T03:25:23+00:00 [st] AG DeadHEN V1.0.0 loaded, Coded by ItsSploited-IDntUseModz
+2026-11-20T03:25:23+00:00 DeadHEN V1.0.0 loaded, Coded by ItsSploited-IDntUseModz
+2026-11-20T03:25:23+00:00 [st] AG [DeadHEN] optional startup warnings 0x4
+2026-11-20T03:25:23+00:00 [DeadHEN] optional startup warnings 0x4
+2026-11-20T03:30:11+00:00 [run] page /
+2026-11-20T03:30:14+00:00 [run] page /launch.html
+2026-11-20T03:30:14+00:00 [page] launch.html alive ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T03:30:14+00:00 [ui] jb-g loaded ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T03:30:14+00:00 [st] BUILD jb=skipjb2 base=ef1670a
+2026-11-20T03:30:14+00:00 [st] FW 14.02
+2026-11-20T03:30:14+00:00 [st] PROOF-OK kernel-table-present  fw=14.02 missing=[] -- dump this firmware with kdump5.html and derive its table with tools/kderive.py; stage=pre_primitive
+2026-11-20T03:30:14+00:00 [st] PROOF-OK payload-table-present  missing=[] payload=deadhen.bin
+2026-11-20T03:30:14+00:00 [st] PROOF-OK kpatch-table-present  missing=[] blob=patchset.bin (afterglow) -- build it from patches/<fw>.c, see patches/1300.c
+2026-11-20T03:30:14+00:00 [st] FW-STATUS state=14.02 webkit=assumed-13.52-identical kernel=afterglow-1402 (apm-UAF, offsets from 14.00 + shiftfit) payload=hen.bin|goldhen.bin
+2026-11-20T03:30:14+00:00 [st] FW-KTABLE idt_rsvd=undefined prison0=undefined rootvnode=undefined kpatch=patchset.bin (afterglow) payload=deadhen.bin src=ps4_offsets.js
+2026-11-20T03:30:14+00:00 [wk] 1/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:30:14+00:00 [st] WEBKIT-ATTEMPT 1/15
+2026-11-20T03:30:14+00:00 [wk] 1/15 SSV-BUILD k=2-n=512
+2026-11-20T03:30:14+00:00 [wk] 1/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:30:14+00:00 [wk] 1/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:30:14+00:00 [wk] 1/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:30:14+00:00 [wk] 1/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-20T03:30:14+00:00 [wk] 1/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:30:14+00:00 [wk] 1/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:30:15+00:00 [wk] 1/15 ADDROF-COVERAGE chars=924176-need=1848336-have=3200000-minSlots=231042
+2026-11-20T03:30:15+00:00 [wk] 1/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:30:15+00:00 [wk] 1/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-20T03:30:15+00:00 [wk] 1/15 ADDROF-POINTERS HOST=0x2023bdb00-TARGET=0x2023bdb40-HOST2=0x2023bdb00-TARGET2=0x2023bdb40
+2026-11-20T03:30:15+00:00 [wk] 1/15 FAKE-ADDRESS host=0x2023bdb00-fake=0x2023bdb10-delta=0x10
+2026-11-20T03:30:15+00:00 [wk] 1/15 SSV-GROOM-ENTER n=512
+2026-11-20T03:30:15+00:00 [wk] 1/15 PREDECESSOR-FILLED qwords=65536-fake=0x2023bdb10
+2026-11-20T03:30:15+00:00 [wk] 1/15 SSV-PLACEMENT-MISS TypeError:Unable to deserialize data.
+2026-11-20T03:30:15+00:00 [st] SSV-PLACEMENT-MISS [1] TypeError:Unable to deserialize data.
+2026-11-20T03:30:15+00:00 [wk] 1/15 CORE-RETRY reason=placement-throw-next-attempt=2-limit=15
+2026-11-20T03:30:15+00:00 [wk] 2/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:30:15+00:00 [st] WEBKIT-ATTEMPT 2/15
+2026-11-20T03:30:15+00:00 [wk] 2/15 SSV-BUILD k=2-n=512
+2026-11-20T03:30:16+00:00 [wk] 2/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:30:16+00:00 [wk] 2/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:30:16+00:00 [wk] 2/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:30:16+00:00 [wk] 2/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-20T03:30:16+00:00 [wk] 2/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:30:16+00:00 [wk] 2/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:30:16+00:00 [wk] 2/15 ADDROF-COVERAGE chars=17701392-need=35402768-have=3200000-minSlots=4425346
+2026-11-20T03:30:16+00:00 [wk] 2/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:30:16+00:00 [wk] 2/15 ADDROF-COPY chars=17701392-source-covered=false
+2026-11-20T03:30:16+00:00 [wk] 2/15 ADDROF-POINTERS HOST=0x202340d80-TARGET=0x202340dc0-HOST2=0x202340d80-TARGET2=0x202340dc0
+2026-11-20T03:30:16+00:00 [wk] 2/15 TRAEGER-WACHSEN slots=4425346-bytes=35402768
+2026-11-20T03:30:16+00:00 [wk] 2/15 ADDROF-FAIL repeat=true-distinct=true-plausible=true-covered=false-minSlots=4425346-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-20T03:30:16+00:00 [st] ADDROF-FAIL [2] repeat=true-distinct=true-plausible=true-covered=false-minSlots=4425346-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-20T03:30:16+00:00 [wk] 2/15 CORE-RETRY reason=addrof-validation-next-attempt=3-limit=15
+2026-11-20T03:30:17+00:00 [wk] 3/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:30:17+00:00 [st] WEBKIT-ATTEMPT 3/15
+2026-11-20T03:30:17+00:00 [wk] 3/15 SSV-BUILD k=2-n=512
+2026-11-20T03:30:17+00:00 [wk] 3/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:30:17+00:00 [wk] 3/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:30:17+00:00 [wk] 3/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:30:17+00:00 [wk] 3/15 ADDROF-PREP-BEGIN slots=4425346-bytes=35402768
+2026-11-20T03:30:17+00:00 [wk] 3/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:30:17+00:00 [wk] 3/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:30:18+00:00 [wk] 3/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:30:18+00:00 [wk] 3/15 ADDROF-COVERAGE chars=34478608-need=68957200-have=35402768-minSlots=8619650
+2026-11-20T03:30:18+00:00 [wk] 3/15 ADDROF-POINTERS HOST=0x202340d80-TARGET=0x202340dc0-HOST2=0x202340d80-TARGET2=0x202340dc0
+2026-11-20T03:30:18+00:00 [wk] 3/15 ADDROF-COPY chars=34478608-source-covered=false
+2026-11-20T03:30:18+00:00 [wk] 3/15 TRAEGER-WACHSEN slots=9000000-bytes=72000000
+2026-11-20T03:30:18+00:00 [wk] 3/15 ADDROF-FAIL repeat=true-distinct=true-plausible=true-covered=false-minSlots=8619650-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-20T03:30:18+00:00 [st] ADDROF-FAIL [3] repeat=true-distinct=true-plausible=true-covered=false-minSlots=8619650-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-20T03:30:18+00:00 [wk] 3/15 CORE-RETRY reason=addrof-validation-next-attempt=4-limit=15
+2026-11-20T03:30:18+00:00 [wk] 4/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:30:18+00:00 [st] WEBKIT-ATTEMPT 4/15
+2026-11-20T03:30:18+00:00 [wk] 4/15 SSV-BUILD k=2-n=512
+2026-11-20T03:30:18+00:00 [wk] 4/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:30:18+00:00 [wk] 4/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:30:19+00:00 [wk] 4/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:30:19+00:00 [wk] 4/15 ADDROF-PREP-BEGIN slots=9000000-bytes=72000000
+2026-11-20T03:30:20+00:00 [wk] 4/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:30:20+00:00 [wk] 4/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:30:20+00:00 [wk] 4/15 ADDROF-COVERAGE chars=924176-need=1848336-have=72000000-minSlots=231042
+2026-11-20T03:30:20+00:00 [wk] 4/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:30:20+00:00 [wk] 4/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-20T03:30:20+00:00 [wk] 4/15 ADDROF-POINTERS HOST=0x2023d4d80-TARGET=0x2023d4dc0-HOST2=0x2023d4d80-TARGET2=0x2023d4dc0
+2026-11-20T03:30:20+00:00 [wk] 4/15 FAKE-ADDRESS host=0x2023d4d80-fake=0x2023d4d90-delta=0x10
+2026-11-20T03:30:20+00:00 [wk] 4/15 SSV-GROOM-ENTER n=512
+2026-11-20T03:30:20+00:00 [wk] 4/15 PREDECESSOR-FILLED qwords=65536-fake=0x2023d4d90
+2026-11-20T03:30:20+00:00 [wk] 4/15 SSV-PLACEMENT-MISS TypeError:Unable to deserialize data.
+2026-11-20T03:30:20+00:00 [wk] 4/15 CORE-RETRY reason=placement-throw-next-attempt=5-limit=15
+2026-11-20T03:30:20+00:00 [st] SSV-PLACEMENT-MISS [4] TypeError:Unable to deserialize data.
+2026-11-20T03:30:21+00:00 [wk] 5/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-20T03:30:21+00:00 [st] WEBKIT-ATTEMPT 5/15
+2026-11-20T03:30:21+00:00 [wk] 5/15 SSV-BUILD k=2-n=512
+2026-11-20T03:30:21+00:00 [wk] 5/15 SSV-BUILT duplicate-index=2
+2026-11-20T03:30:21+00:00 [wk] 5/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-20T03:30:21+00:00 [wk] 5/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-20T03:30:21+00:00 [wk] 5/15 ADDROF-PREP-BEGIN slots=9000000-bytes=72000000
+2026-11-20T03:30:22+00:00 [wk] 5/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-20T03:30:22+00:00 [wk] 5/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-20T03:30:22+00:00 [wk] 5/15 ADDROF-COVERAGE chars=924176-need=1848336-have=72000000-minSlots=231042
+2026-11-20T03:30:22+00:00 [wk] 5/15 ADDROF-RETURNED deadhen-core-114
+2026-11-20T03:30:22+00:00 [wk] 5/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-20T03:30:22+00:00 [wk] 5/15 ADDROF-POINTERS HOST=0x20486cd80-TARGET=0x20486cdc0-HOST2=0x20486cd80-TARGET2=0x20486cdc0
+2026-11-20T03:30:22+00:00 [wk] 5/15 FAKE-ADDRESS host=0x20486cd80-fake=0x20486cd90-delta=0x10
+2026-11-20T03:30:22+00:00 [wk] 5/15 SSV-GROOM-ENTER n=512
+2026-11-20T03:30:22+00:00 [wk] 5/15 PREDECESSOR-FILLED qwords=65536-fake=0x20486cd90
+2026-11-20T03:30:22+00:00 [wk] 5/15 RW-CARRIER sid=0x10640-vector=0x2012f9200-length=0x100-mode=0x0
+2026-11-20T03:30:22+00:00 [wk] 5/15 SSV-RETURNED-CLEARED length=327681-predecessor-cleared=true
+2026-11-20T03:30:22+00:00 [wk] 5/15 JSC-PROFILE u8=0x28-u8flags=0x8-mode=0x0-obj=0x18-objflags=0x0-fn=0x1a-fnflags=0xe-nx=0x8-nxflags=0x0
+2026-11-20T03:30:22+00:00 [wk] 5/15 HOLDER cell=0x20486cdc0-textarea=0x201e9a408-markerA=0x202010160-markerB=0x2020101a0
+2026-11-20T03:30:22+00:00 [wk] 5/15 RW-HEADER-HEX 4006010000280800a881ee010200000000922f0102000000000100000000000000000000000000005800000000000000
+2026-11-20T03:30:22+00:00 [wk] 5/15 READ-PRIMITIVE-PASS arbitrary-read-established-firmware-offsets-asserted=none
+2026-11-20T03:30:22+00:00 [st] PAIR-STATUS state=disabled promoted=false   (promotion off: the 137 MB stays pinned)
+2026-11-20T03:30:22+00:00 [st] PRIMITIVE-OK
+2026-11-20T03:30:22+00:00 [st] HX1400-LIBKERNEL-ALIGN adjust=0x3d80 base=80a960000
+2026-11-20T03:30:22+00:00 [st] BASES webkit=821b84000 libkernel=80a960000
+2026-11-20T03:30:22+00:00 [st] PROOF-OK module-bases-0x4000-aligned
+2026-11-20T03:30:22+00:00 [st] PROOF-OK gadget-table-fits-module  15/15
+2026-11-20T03:30:22+00:00 [st] STUBS seeded=0 scanned=24
+2026-11-20T03:30:22+00:00 [st] PROOF-OK syscall-page-needs-stub
+2026-11-20T03:30:22+00:00 [st] AG-HANDOFF afterglow module pre-loaded, handing off
+2026-11-20T03:30:22+00:00 [st] AG [pre] params ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T03:30:22+00:00 [pre] params ?v=deadhen110&log=1&afterglow=run&mode=deadhen&payload=deadhen.bin&attempts=15&shnstop=0
+2026-11-20T03:30:22+00:00 [st] AG [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-20T03:30:22+00:00 [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-20T03:30:22+00:00 [st] AG afterglow -- supplied raw13 chain, rebuilt DeadHEN for PS4 14.02
+2026-11-20T03:30:22+00:00 afterglow -- supplied raw13 chain, rebuilt DeadHEN for PS4 14.02
+2026-11-20T03:30:23+00:00 [st] AG [DeadHEN] 14.02 startup options 0x39
+2026-11-20T03:30:23+00:00 [DeadHEN] 14.02 startup options 0x39
+2026-11-20T03:30:23+00:00 [st] AG [pre] 298776 bytes ready for PS4 14.02
+2026-11-20T03:30:23+00:00 [pre] 298776 bytes ready for PS4 14.02
+2026-11-20T03:30:23+00:00 [st] AG   pinned to core 6 of [6,7]
+2026-11-20T03:30:23+00:00   pinned to core 6 of [6,7]
+2026-11-20T03:30:23+00:00 [st] AG [1] firing first take ...
+2026-11-20T03:30:23+00:00 [1] firing first take ...
+2026-11-20T03:30:23+00:00 [st] AG     rop stack takes 70 calls per entry
+2026-11-20T03:30:23+00:00     rop stack takes 70 calls per entry
+2026-11-20T03:30:23+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:30:23+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:30:23+00:00 [st] AG [1] take returned -1, scanning 16384 bytes
+2026-11-20T03:30:23+00:00 [1] take returned -1, scanning 16384 bytes
+2026-11-20T03:30:23+00:00 [st] AG [1] leak: queue=-1 sprays=126 anchor=0xffffffffc29dac30 (both readings agree)
+2026-11-20T03:30:23+00:00 [1] leak: queue=-1 sprays=126 anchor=0xffffffffc29dac30 (both readings agree)
+2026-11-20T03:30:23+00:00 [st] AG     base 0xffffffffc28f4000
+2026-11-20T03:30:23+00:00     base 0xffffffffc28f4000
+2026-11-20T03:30:23+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:30:23+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:30:23+00:00 [st] AG [1b] gadget scan: chain=-1
+2026-11-20T03:30:23+00:00 [1b] gadget scan: chain=-1
+2026-11-20T03:30:23+00:00 [st] AG [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-20T03:30:23+00:00 [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-20T03:30:23+00:00 [st] AG [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-20T03:30:23+00:00 [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-20T03:30:23+00:00 [st] AG [3a] walking 77 of 420 entries, 135 mapped
+2026-11-20T03:30:23+00:00 [3a] walking 77 of 420 entries, 135 mapped
+2026-11-20T03:30:23+00:00 [st] AG     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:30:23+00:00     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:30:23+00:00 [st] AG [3] chain=-1 file=0xffff9e6e1332ba18 ops=0xffffffffc43704f8
+2026-11-20T03:30:23+00:00 [3] chain=-1 file=0xffff9e6e1332ba18 ops=0xffffffffc43704f8
+2026-11-20T03:30:23+00:00 [st] AG [4] mapping 75 at 0xffff9e7078c8bb40 rights=0x5 ceiling=0x15
+2026-11-20T03:30:23+00:00 [4] mapping 75 at 0xffff9e7078c8bb40 rights=0x5 ceiling=0x15
+2026-11-20T03:30:23+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:30:23+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-20T03:30:23+00:00 [st] AG [5] widen and hook: -1
+2026-11-20T03:30:23+00:00 [5] widen and hook: -1
+2026-11-20T03:30:23+00:00 [st] AG [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-20T03:30:23+00:00 [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-20T03:30:23+00:00 [st] AG [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-20T03:30:23+00:00 [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-20T03:30:23+00:00 [st] AG [6] kernel patched, rwx is open -- 4 shots used
+2026-11-20T03:30:23+00:00 [6] kernel patched, rwx is open -- 4 shots used
+2026-11-20T03:30:23+00:00 [st] AG [7] gate is live, thread 0xffff9e6e13144590
+2026-11-20T03:30:23+00:00 [7] gate is live, thread 0xffff9e6e13144590
+2026-11-20T03:30:23+00:00 [st] AG [8] 15 of 15 kernel patches in place
+2026-11-20T03:30:23+00:00 [8] 15 of 15 kernel patches in place
+2026-11-20T03:30:23+00:00 [st] AG [9] jailbroken, uid 0
+2026-11-20T03:30:23+00:00 [9] jailbroken, uid 0
+2026-11-20T03:30:23+00:00 [st] AG [10] kernel interface is live -- 220 handles held open
+2026-11-20T03:30:23+00:00 [10] kernel interface is live -- 220 handles held open
+2026-11-20T03:30:23+00:00 [st] AG [t] reading the padding at 0xffffffffc342e400
+2026-11-20T03:30:23+00:00 [t] reading the padding at 0xffffffffc342e400
+2026-11-20T03:30:23+00:00 [st] AG [t] it holds 0x0000000000000000
+2026-11-20T03:30:23+00:00 [t] it holds 0x0000000000000000
+2026-11-20T03:30:23+00:00 [st] AG [t] looking for the device table across 220 handles
+2026-11-20T03:30:23+00:00 [t] looking for the device table across 220 handles
+2026-11-20T03:30:23+00:00 [st] AG [t] 220 of 220 handles on the copy
+2026-11-20T03:30:23+00:00 [t] 220 of 220 handles on the copy
+2026-11-20T03:30:23+00:00 [st] AG [t] 4 of 4 queues on the copy
+2026-11-20T03:30:23+00:00 [t] 4 of 4 queues on the copy
+2026-11-20T03:30:24+00:00 [st] AG [t] note lists emptied on 4 of 4 queues
+2026-11-20T03:30:24+00:00 [t] note lists emptied on 4 of 4 queues
+2026-11-20T03:30:24+00:00 [st] AG [t] all 220 handles are on the copy
+2026-11-20T03:30:24+00:00 [t] all 220 handles are on the copy
+2026-11-20T03:30:24+00:00 [st] AG handles defused -- this page may close
+2026-11-20T03:30:24+00:00 handles defused -- this page may close
+2026-11-20T03:30:24+00:00 [st] AG [p] Attempting to load deadhen.bin
+2026-11-20T03:30:24+00:00 [p] Attempting to load deadhen.bin
+2026-11-20T03:30:24+00:00 [st] AG [DeadHEN] 14.02 startup options 0x39
+2026-11-20T03:30:24+00:00 [DeadHEN] 14.02 startup options 0x39
+2026-11-20T03:30:24+00:00 [st] AG [p] 14.02 kernel patchset applied
+2026-11-20T03:30:24+00:00 [p] 14.02 kernel patchset applied
+2026-11-20T03:30:24+00:00 [st] AG [p] entry page executes in ring 3, loading payload
+2026-11-20T03:30:24+00:00 [p] entry page executes in ring 3, loading payload
+2026-11-20T03:30:25+00:00 [st] AG [p] payload copied and verified, starting thread
+2026-11-20T03:30:25+00:00 [p] payload copied and verified, starting thread
+2026-11-20T03:30:25+00:00 [st] AG [p] pthread_create at 0x000000080a9794d0 = libkernel +0x194d0
+2026-11-20T03:30:25+00:00 [p] pthread_create at 0x000000080a9794d0 = libkernel +0x194d0
+2026-11-20T03:30:25+00:00 [st] AG [p] 298776 bytes at 0x0000000213000000, thread rc=0 -- running
+2026-11-20T03:30:25+00:00 [p] 298776 bytes at 0x0000000213000000, thread rc=0 -- running
+2026-11-20T03:30:25+00:00 [st] AG [p] deadhen.bin thread started; startup stages follow in the log
+2026-11-20T03:30:25+00:00 [p] deadhen.bin thread started; startup stages follow in the log
+2026-11-20T03:30:25+00:00 [st] AG ========================================
+2026-11-20T03:30:25+00:00 ========================================
+2026-11-20T03:30:25+00:00 [st] AG   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-20T03:30:25+00:00   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-20T03:30:25+00:00 [st] AG   Patches: 15/15
+2026-11-20T03:30:25+00:00   Patches: 15/15
+2026-11-20T03:30:25+00:00 [st] AG   Payload: deadhen.bin
+2026-11-20T03:30:25+00:00   Payload: deadhen.bin
+2026-11-20T03:30:25+00:00 [st] AG ========================================
+2026-11-20T03:30:26+00:00 ========================================
+2026-11-20T03:30:26+00:00 [st] AG [DeadHEN] Debug Settings patches value=0x0
+2026-11-20T03:30:26+00:00 [DeadHEN] Debug Settings patches value=0x0
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] start 0x39 g0x1f
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] scaf ini=-17 ln=-17
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu: waiting for SceShellUI
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu proc=ffff9e6e130c56d0
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu fb scan=0 pcb=0 tab=0 mod=0
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu pr m=0 off=8e430 tcb=882b3f880 f=882b2bf20
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu tls hit=8e430 fsb=882b2bf20
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu ctx mono=81a538000 fsb=882b2bf20 k=80f408000
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu TLS=882b2bf20 libkernel=80f408000
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu image=9a0000000 span=d0000
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu arena=900000000
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] FTP mapped=9c0000000 span=10000
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] binloader mapped=9d0000000 span=10000
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu native code writer installed
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu nw td=ffff9e7078cc0b20 pcb=ffffff8074813b80 rip=ffffffffc2ab6bc0 rsp=ffffff8074813aa8 r0
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu seed td=ffff9e7078cc0b20 pcb=ffffff8074813b80 fs=882b2bf20 rb=882b2bf20 h0=882b2bf20
+2026-11-20T03:30:26+00:00 [klog] [DeadHEN] menu gate released rip=ffffffffc2b24db5 rsp=ffffff8074813958
+2026-11-20T03:30:26+00:00 [st] AG [DeadHEN] menu process value=0x1
+2026-11-20T03:30:26+00:00 [DeadHEN] menu process value=0x1
+2026-11-20T03:30:27+00:00 [klog] [DeadHEN] menu custom tools: 32 actions result=0
+2026-11-20T03:30:27+00:00 [klog] [DeadHEN] menu settings hooks: installed (init=8 writes=136)
+2026-11-20T03:30:27+00:00 [klog] [DeadHEN] menu startup result: 0
+2026-11-20T03:30:27+00:00 [klog] [DeadHEN] FTP phase=4 result=3 import=0 listener=-1 active=0
+2026-11-20T03:30:27+00:00 [klog] [DeadHEN] binloader phase=4 result=3 import=0 listener=-1 active=0
+2026-11-20T03:30:27+00:00 [klog] [DeadHEN] ready 0x4
+2026-11-20T03:30:27+00:00 [klog] DeadHEN V1.0.0 loaded, Coded by ItsSploited-IDntUseModz
+2026-11-20T03:30:27+00:00 [klog] [DeadHEN] ftp sup
+2026-11-20T03:30:27+00:00 [st] AG [DeadHEN] FTP result=0x3 phase=4 operation=3
+2026-11-20T03:30:27+00:00 [DeadHEN] FTP result=0x3 phase=4 operation=3
+2026-11-20T03:30:27+00:00 [st] AG [DeadHEN] Binloader result=0x3 phase=4 operation=3
+2026-11-20T03:30:27+00:00 [DeadHEN] Binloader result=0x3 phase=4 operation=3
+2026-11-20T03:30:27+00:00 [st] AG [DeadHEN] startup complete value=0x4
+2026-11-20T03:30:27+00:00 [DeadHEN] startup complete value=0x4
+2026-11-20T03:30:27+00:00 [st] AG DeadHEN V1.0.0 loaded, Coded by ItsSploited-IDntUseModz
+2026-11-20T03:30:27+00:00 DeadHEN V1.0.0 loaded, Coded by ItsSploited-IDntUseModz
+2026-11-20T03:30:27+00:00 [st] AG [DeadHEN] optional startup warnings 0x4
+2026-11-20T03:30:27+00:00 [DeadHEN] optional startup warnings 0x4

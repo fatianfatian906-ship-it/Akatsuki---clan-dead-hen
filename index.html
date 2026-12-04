@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DeadHEN</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="deadhen.img" type="image/png" />
+  <style>
+  #gate{position:fixed;inset:0;z-index:9999;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  #gate-canvas{position:absolute;inset:0;width:100%;height:100%}
+  #gate-box{position:relative;z-index:1;border:1px solid #cc0000;padding:40px 50px;text-align:center;font-family:'Courier New',Courier,monospace;min-width:280px;max-width:340px;background:rgba(0,0,0,0.88);animation:redPulse 2s ease-in-out infinite}
+  @keyframes redPulse{
+    0%,100%{box-shadow:0 0 8px #cc0000,0 0 20px #440000,inset 0 0 8px rgba(204,0,0,.08)}
+    50%{box-shadow:0 0 28px #ff0000,0 0 60px #cc0000,0 0 100px #550000,inset 0 0 22px rgba(255,0,0,.18)}
+  }
+  #gate-title{color:#ff0000;font-size:1rem;letter-spacing:.18em;text-shadow:0 0 10px #cc0000,0 0 22px #ff0000;margin-bottom:6px}
+  #gate-sub{color:#005500;font-size:.72rem;letter-spacing:.1em;margin-bottom:28px;text-shadow:0 0 8px #00ff41}
+  #gate-input{display:block;width:100%;background:#000;border:1px solid #330000;color:#ff0;padding:10px 14px;font-family:'Courier New',monospace;font-size:1.1rem;letter-spacing:.2em;text-align:center;outline:none;margin-bottom:14px;box-sizing:border-box;transition:border-color .2s,box-shadow .2s}
+  #gate-input:focus{border-color:#cc0000;box-shadow:0 0 10px #660000}
+  #gate-btn{background:transparent;border:1px solid #cc0000;color:#00ff41;padding:9px 28px;font-family:'Courier New',monospace;font-size:.85rem;letter-spacing:.12em;cursor:pointer;width:100%;transition:background .12s,color .12s,box-shadow .15s;text-shadow:0 0 6px #00ff41}
+  #gate-btn:hover{background:#cc0000;color:#000;box-shadow:0 0 18px #ff0000}
+  #gate-err{color:#ff0000;font-size:.75rem;margin-top:10px;letter-spacing:.08em;min-height:1.2em;text-shadow:0 0 6px #ff0000}
+  @keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+  </style>
+  </head>
+  <body>
+    <audio id="bgMusic" src="akatsuki.mp3" loop preload="auto" style="display:none"></audio>
+
+    <canvas id="matrix"></canvas>
+    <div class="scanlines"></div>
+
+    <div class="content">
+      <img class="brand-image" src="deadhen.img" width="192" height="192" alt="DeadHEN">
+
+      <h1 class="title" data-text="• DeadHEN •">• DeadHEN •</h1>
+      <p class="subtitle">&gt;&gt; DeadHEN // PS4 FW 14.02</p>
+      <p class="subtitle">Project by DeadHEN</p>
+      <p class="status" id="count">[ INITIALIZING... ]</p>
+    </div>
+
+    <script>
+    // Return visits may still carry the old cache-first worker; registering
+    // the purge copy here clears it. It never navigates this page.
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js").catch(function(){});
+    }
+    </script>
+
+    <script>
+    (function(){
+      // ── keyless: no code gate, the page arms itself ──────────────────────
+      function unlock(){
+        var bgm=document.getElementById('bgMusic');
+        if(bgm){bgm.volume=0.5;bgm.play().catch(function(){});}
+        var s1=document.createElement('script');
+        s1.src='matrix.js?v=1402b';
+        document.body.appendChild(s1);
+        s1.onload=function(){
+          var s2=document.createElement('script');
+          s2.src='launch.js?v=deadhen110';
+          document.body.appendChild(s2);
+        };
+      }
+      setTimeout(unlock,300);
+    })();
+    </script>
+  </body>
+</html>

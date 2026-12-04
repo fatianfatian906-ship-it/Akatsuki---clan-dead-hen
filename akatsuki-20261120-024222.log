@@ -1,0 +1,516 @@
+2026-11-19T21:53:39+00:00 [payload] TCP debug listener on 0.0.0.0:9023
+2026-11-19T21:53:39+00:00 [payload] UDP listener on 0.0.0.0:9023
+2026-11-19T21:53:39+00:00 [klog] UDP listener on 0.0.0.0:3232 -- payload printf
+2026-11-19T21:53:39+00:00 [run] server up on 192.168.1.75:8000
+2026-11-19T21:53:55+00:00 [run] page /
+2026-11-19T21:53:58+00:00 [run] page /launch.html
+2026-11-19T21:53:58+00:00 [page] launch.html alive ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T21:53:58+00:00 [ui] jb-g loaded ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T21:53:58+00:00 [st] BUILD jb=skipjb2 base=ef1670a
+2026-11-19T21:53:58+00:00 [st] FW 14.02
+2026-11-19T21:53:58+00:00 [st] PROOF-OK kernel-table-present  fw=14.02 missing=[] -- dump this firmware with kdump5.html and derive its table with tools/kderive.py; stage=pre_primitive
+2026-11-19T21:53:58+00:00 [st] PROOF-OK kpatch-table-present  missing=[] blob=patchset.bin (afterglow) -- build it from patches/<fw>.c, see patches/1300.c
+2026-11-19T21:53:58+00:00 [st] PROOF-OK payload-table-present  missing=[] payload=sploithen.bin
+2026-11-19T21:53:58+00:00 [st] FW-STATUS state=14.02 webkit=assumed-13.52-identical kernel=afterglow-1402 (apm-UAF, offsets from 14.00 + shiftfit) payload=hen.bin|goldhen.bin
+2026-11-19T21:53:58+00:00 [st] FW-KTABLE idt_rsvd=undefined prison0=undefined rootvnode=undefined kpatch=patchset.bin (afterglow) payload=sploithen.bin src=ps4_offsets.js
+2026-11-19T21:53:58+00:00 [wk] 1/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-19T21:53:58+00:00 [st] WEBKIT-ATTEMPT 1/15
+2026-11-19T21:53:58+00:00 [wk] 1/15 SSV-BUILD k=2-n=512
+2026-11-19T21:53:58+00:00 [wk] 1/15 SSV-BUILT duplicate-index=2
+2026-11-19T21:53:58+00:00 [wk] 1/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-19T21:53:58+00:00 [wk] 1/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-19T21:53:58+00:00 [wk] 1/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-19T21:53:58+00:00 [wk] 1/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-19T21:53:58+00:00 [wk] 1/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-19T21:53:59+00:00 [wk] 1/15 ADDROF-COVERAGE chars=924176-need=1848336-have=3200000-minSlots=231042
+2026-11-19T21:53:59+00:00 [wk] 1/15 ADDROF-RETURNED sploithen-core-114
+2026-11-19T21:53:59+00:00 [wk] 1/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-19T21:53:59+00:00 [wk] 1/15 ADDROF-POINTERS HOST=0x201fd1b80-TARGET=0x201fd1bc0-HOST2=0x201fd1b80-TARGET2=0x201fd1bc0
+2026-11-19T21:53:59+00:00 [wk] 1/15 FAKE-ADDRESS host=0x201fd1b80-fake=0x201fd1b90-delta=0x10
+2026-11-19T21:53:59+00:00 [wk] 1/15 SSV-GROOM-ENTER n=512
+2026-11-19T21:53:59+00:00 [wk] 1/15 PREDECESSOR-FILLED qwords=65536-fake=0x201fd1b90
+2026-11-19T21:53:59+00:00 [wk] 1/15 SSV-RETURNED-CLEARED length=327681-predecessor-cleared=true
+2026-11-19T21:53:59+00:00 [wk] 1/15 RW-CARRIER sid=0x10640-vector=0x200efe800-length=0x100-mode=0x0
+2026-11-19T21:53:59+00:00 [wk] 1/15 HOLDER cell=0x201fd1bc0-textarea=0x2019225e8-markerA=0x2013143e0-markerB=0x201314400
+2026-11-19T21:53:59+00:00 [wk] 1/15 JSC-PROFILE u8=0x28-u8flags=0x8-mode=0x0-obj=0x18-objflags=0x0-fn=0x1a-fnflags=0xe-nx=0x8-nxflags=0x0
+2026-11-19T21:53:59+00:00 [wk] 1/15 READ-PRIMITIVE-PASS arbitrary-read-established-firmware-offsets-asserted=none
+2026-11-19T21:53:59+00:00 [wk] 1/15 RW-HEADER-HEX 4006010000280800a8c1af010200000000e8ef0002000000000100000000000000000000000000005800000000000000
+2026-11-19T21:53:59+00:00 [st] PAIR-STATUS state=disabled promoted=false   (promotion off: the 137 MB stays pinned)
+2026-11-19T21:53:59+00:00 [st] BASES webkit=804f04000 libkernel=822490000
+2026-11-19T21:53:59+00:00 [st] PRIMITIVE-OK
+2026-11-19T21:53:59+00:00 [st] PROOF-OK gadget-table-fits-module  15/15
+2026-11-19T21:53:59+00:00 [st] HX1400-LIBKERNEL-ALIGN adjust=0x3d80 base=822490000
+2026-11-19T21:53:59+00:00 [st] PROOF-OK module-bases-0x4000-aligned
+2026-11-19T21:53:59+00:00 [st] STUBS seeded=0 scanned=24
+2026-11-19T21:53:59+00:00 [st] PROOF-OK syscall-page-needs-stub
+2026-11-19T21:53:59+00:00 [st] AG-HANDOFF afterglow module pre-loaded, handing off
+2026-11-19T21:53:59+00:00 [st] AG [pre] params ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T21:53:59+00:00 [pre] params ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T21:53:59+00:00 [st] AG [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-19T21:53:59+00:00 [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-19T21:53:59+00:00 [st] AG afterglow -- supplied raw13 chain, rebuilt SploitHEN for PS4 14.02
+2026-11-19T21:53:59+00:00 afterglow -- supplied raw13 chain, rebuilt SploitHEN for PS4 14.02
+2026-11-19T21:53:59+00:00 [st] AG [SploitHEN] 14.02 startup options 0x39
+2026-11-19T21:53:59+00:00 [SploitHEN] 14.02 startup options 0x39
+2026-11-19T21:53:59+00:00 [st] AG [pre] 298776 bytes ready for PS4 14.02
+2026-11-19T21:53:59+00:00 [pre] 298776 bytes ready for PS4 14.02
+2026-11-19T21:53:59+00:00 [st] AG   pinned to core 6 of [6,7]
+2026-11-19T21:53:59+00:00 [st] AG [1] firing first take ...
+2026-11-19T21:53:59+00:00 [1] firing first take ...
+2026-11-19T21:53:59+00:00 [st] AG     rop stack takes 70 calls per entry
+2026-11-19T21:53:59+00:00     rop stack takes 70 calls per entry
+2026-11-19T21:53:59+00:00 [st] AG     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-19T21:53:59+00:00     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-19T21:53:59+00:00 [st] AG [1] take returned -1, scanning 16384 bytes
+2026-11-19T21:53:59+00:00 [1] take returned -1, scanning 16384 bytes
+2026-11-19T21:53:59+00:00 [st] AG [1] leak: queue=-1 sprays=126 anchor=0xffffffff9a076c30 (both readings agree)
+2026-11-19T21:53:59+00:00 [1] leak: queue=-1 sprays=126 anchor=0xffffffff9a076c30 (both readings agree)
+2026-11-19T21:53:59+00:00 [st] AG     base 0xffffffff99f90000
+2026-11-19T21:53:59+00:00     base 0xffffffff99f90000
+2026-11-19T21:54:00+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T21:54:00+00:00 [st] AG [1b] gadget scan: chain=-1
+2026-11-19T21:54:00+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T21:54:00+00:00 [1b] gadget scan: chain=-1
+2026-11-19T21:54:00+00:00 [st] AG [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-19T21:54:00+00:00 [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-19T21:54:00+00:00 [st] AG [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-19T21:54:00+00:00 [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-19T21:54:00+00:00 [st] AG [3a] walking 86 of 420 entries, 134 mapped
+2026-11-19T21:54:00+00:00 [3a] walking 86 of 420 entries, 134 mapped
+2026-11-19T21:54:00+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T21:54:00+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T21:54:00+00:00 [st] AG [3] chain=-1 file=0xffff9e0910608ea0 ops=0xffffffff9ba0c4f8
+2026-11-19T21:54:00+00:00 [st] AG [4] mapping 84 at 0xffff9e0906dc5500 rights=0x5 ceiling=0x15
+2026-11-19T21:54:00+00:00 [3] chain=-1 file=0xffff9e0910608ea0 ops=0xffffffff9ba0c4f8
+2026-11-19T21:54:00+00:00 [4] mapping 84 at 0xffff9e0906dc5500 rights=0x5 ceiling=0x15
+2026-11-19T21:54:00+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T21:54:00+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T21:54:00+00:00 [st] AG [5] widen and hook: -1
+2026-11-19T21:54:00+00:00 [5] widen and hook: -1
+2026-11-19T21:54:00+00:00 [st] AG [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-19T21:54:00+00:00 [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-19T21:54:00+00:00 [st] AG [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-19T21:54:00+00:00 [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-19T21:54:00+00:00 [st] AG [6] kernel patched, rwx is open -- 4 shots used
+2026-11-19T21:54:00+00:00 [6] kernel patched, rwx is open -- 4 shots used
+2026-11-19T21:54:00+00:00 [st] AG [7] gate is live, thread 0xffff9e090df52160
+2026-11-19T21:54:00+00:00 [7] gate is live, thread 0xffff9e090df52160
+2026-11-19T21:54:00+00:00 [st] AG [8] 15 of 15 kernel patches in place
+2026-11-19T21:54:00+00:00 [8] 15 of 15 kernel patches in place
+2026-11-19T21:54:00+00:00 [st] AG [9] jailbroken, uid 0
+2026-11-19T21:54:00+00:00 [9] jailbroken, uid 0
+2026-11-19T21:54:00+00:00 [st] AG [10] kernel interface is live -- 220 handles held open
+2026-11-19T21:54:00+00:00 [10] kernel interface is live -- 220 handles held open
+2026-11-19T21:54:00+00:00 [st] AG [t] reading the padding at 0xffffffff9aaca400
+2026-11-19T21:54:00+00:00 [t] reading the padding at 0xffffffff9aaca400
+2026-11-19T21:54:00+00:00 [st] AG [t] it holds 0x0000000000000000
+2026-11-19T21:54:00+00:00 [t] it holds 0x0000000000000000
+2026-11-19T21:54:00+00:00 [st] AG [t] looking for the device table across 220 handles
+2026-11-19T21:54:00+00:00 [t] looking for the device table across 220 handles
+2026-11-19T21:54:00+00:00 [st] AG [t] 220 of 220 handles on the copy
+2026-11-19T21:54:00+00:00 [t] 220 of 220 handles on the copy
+2026-11-19T21:54:00+00:00 [st] AG [t] 4 of 4 queues on the copy
+2026-11-19T21:54:00+00:00 [t] 4 of 4 queues on the copy
+2026-11-19T21:54:00+00:00 [st] AG [t] note lists emptied on 4 of 4 queues
+2026-11-19T21:54:00+00:00 [t] note lists emptied on 4 of 4 queues
+2026-11-19T21:54:00+00:00 [t] all 220 handles are on the copy
+2026-11-19T21:54:00+00:00 [st] AG [t] all 220 handles are on the copy
+2026-11-19T21:54:00+00:00 [st] AG handles defused -- this page may close
+2026-11-19T21:54:00+00:00 handles defused -- this page may close
+2026-11-19T21:54:00+00:00 [st] AG [p] Attempting to load sploithen.bin
+2026-11-19T21:54:00+00:00 [p] Attempting to load sploithen.bin
+2026-11-19T21:54:00+00:00 [st] AG [SploitHEN] 14.02 startup options 0x39
+2026-11-19T21:54:00+00:00 [SploitHEN] 14.02 startup options 0x39
+2026-11-19T21:54:00+00:00 [st] AG [p] 14.02 kernel patchset applied
+2026-11-19T21:54:00+00:00 [p] 14.02 kernel patchset applied
+2026-11-19T21:54:00+00:00 [st] AG [p] entry page executes in ring 3, loading payload
+2026-11-19T21:54:00+00:00 [p] entry page executes in ring 3, loading payload
+2026-11-19T21:54:00+00:00   pinned to core 6 of [6,7]
+2026-11-19T21:54:02+00:00 [st] AG [p] payload copied and verified, starting thread
+2026-11-19T21:54:02+00:00 [st] AG [p] pthread_create at 0x00000008224a94d0 = libkernel +0x194d0
+2026-11-19T21:54:02+00:00 [p] payload copied and verified, starting thread
+2026-11-19T21:54:02+00:00 [p] pthread_create at 0x00000008224a94d0 = libkernel +0x194d0
+2026-11-19T21:54:02+00:00 [st] AG [p] 298776 bytes at 0x0000000204a00000, thread rc=0 -- running
+2026-11-19T21:54:02+00:00 [p] 298776 bytes at 0x0000000204a00000, thread rc=0 -- running
+2026-11-19T21:54:02+00:00 [st] AG [p] sploithen.bin thread started; startup stages follow in the log
+2026-11-19T21:54:02+00:00 [p] sploithen.bin thread started; startup stages follow in the log
+2026-11-19T21:54:02+00:00 [st] AG ========================================
+2026-11-19T21:54:02+00:00 ========================================
+2026-11-19T21:54:02+00:00 [st] AG   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-19T21:54:02+00:00 [st] AG   Patches: 15/15
+2026-11-19T21:54:02+00:00   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-19T21:54:02+00:00   Patches: 15/15
+2026-11-19T21:54:02+00:00 [st] AG   Payload: sploithen.bin
+2026-11-19T21:54:02+00:00   Payload: sploithen.bin
+2026-11-19T21:54:02+00:00 [st] AG ========================================
+2026-11-19T21:54:02+00:00 ========================================
+2026-11-19T21:54:02+00:00 [st] AG [SploitHEN] Debug Settings patches value=0x0
+2026-11-19T21:54:02+00:00 [SploitHEN] Debug Settings patches value=0x0
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] Starting 14.02, options 0x39 groups 0x1f
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu: waiting for SceShellUI
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu proc=ffff9e09068096d0
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu fb scan=0 pcb=0 tab=0 mod=0
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu pr m=0 off=8e430 tcb=882087820 f=882087d20
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu tls hit=8e430 fsb=882087d20
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu ctx mono=81efe4000 fsb=882087d20 k=8119d0000
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu TLS=882087d20 libkernel=8119d0000
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu image=9a0000000 span=d0000
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu arena=900000000
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] FTP mapped=9c0000000 span=10000
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] binloader mapped=9d0000000 span=10000
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu native code writer installed
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu nw td=ffff9e0a0429b7a0 pcb=ffffff807d46fb80 rip=ffffffff9a152bc0 rsp=ffffff807d46faa8 r0
+2026-11-19T21:54:02+00:00 [klog] [SPLOIT] menu seed td=ffff9e0a0429b7a0 pcb=ffffff807d46fb80 fs=882087d20 rb=882087d20 h0=882087d20
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] menu gate released rip=ffffffff9a1c0db5 rsp=ffffff807d46f958
+2026-11-19T21:54:03+00:00 [st] AG [SploitHEN] menu process value=0x1
+2026-11-19T21:54:03+00:00 [SploitHEN] menu process value=0x1
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] menu custom tools: 32 actions result=0
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] menu settings hooks: installed (init=8 writes=136)
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] menu startup result: 0
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] FTP phase=4 result=3 import=0 listener=-1 active=0
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] binloader phase=4 result=3 import=0 listener=-1 active=0
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] console load notification sent
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] Core ready, optional startup warnings 0x4
+2026-11-19T21:54:03+00:00 [klog] SploitHen V1.1.0 loaded coded by ItsSploited
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] FTP menu supervisor enter
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] FTP listening on port 2121
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] FTP menu listener port 2121 nonblock=1
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] FTP ip ifconf=0 probe=8b01a8c0 host=4b01a8c0
+2026-11-19T21:54:03+00:00 [klog] [SPLOIT] FTP toast: FTP On 192.168.1.139 on port 2121
+2026-11-19T21:54:03+00:00 [st] AG [SploitHEN] FTP result=0x3 phase=4 operation=3
+2026-11-19T21:54:03+00:00 [SploitHEN] FTP result=0x3 phase=4 operation=3
+2026-11-19T21:54:03+00:00 [st] AG [SploitHEN] Binloader result=0x3 phase=4 operation=3
+2026-11-19T21:54:03+00:00 [SploitHEN] Binloader result=0x3 phase=4 operation=3
+2026-11-19T21:54:03+00:00 [st] AG [SploitHEN] startup complete value=0x4
+2026-11-19T21:54:03+00:00 [SploitHEN] startup complete value=0x4
+2026-11-19T21:54:03+00:00 [st] AG SploitHen V1.1.0 loaded coded by ItsSploited
+2026-11-19T21:54:03+00:00 SploitHen V1.1.0 loaded coded by ItsSploited
+2026-11-19T21:54:03+00:00 [st] AG [SploitHEN] optional startup warnings 0x4
+2026-11-19T21:54:03+00:00 [SploitHEN] optional startup warnings 0x4
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP client connected fd=211 fl=2
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP cmd AUTH TLS
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP cmd AUTH SSL
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP cmd USER gg
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP cmd PASS
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP cmd SYST
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP cmd FEAT
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP cmd OPTS UTF8 ON
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP cmd PWD
+2026-11-19T21:54:19+00:00 [klog] [SPLOIT] FTP pasv ifconf=0 adv=192.168.1.139
+2026-11-19T22:04:27+00:00 [run] page /index.html
+2026-11-19T22:04:43+00:00 [run] page /
+2026-11-19T22:04:46+00:00 [run] page /launch.html
+2026-11-19T22:04:46+00:00 [page] launch.html alive ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T22:04:46+00:00 [ui] jb-g loaded ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T22:04:46+00:00 [st] BUILD jb=skipjb2 base=ef1670a
+2026-11-19T22:04:46+00:00 [st] FW 14.02
+2026-11-19T22:04:46+00:00 [st] PROOF-OK kernel-table-present  fw=14.02 missing=[] -- dump this firmware with kdump5.html and derive its table with tools/kderive.py; stage=pre_primitive
+2026-11-19T22:04:46+00:00 [st] PROOF-OK kpatch-table-present  missing=[] blob=patchset.bin (afterglow) -- build it from patches/<fw>.c, see patches/1300.c
+2026-11-19T22:04:46+00:00 [st] PROOF-OK payload-table-present  missing=[] payload=sploithen.bin
+2026-11-19T22:04:46+00:00 [st] FW-STATUS state=14.02 webkit=assumed-13.52-identical kernel=afterglow-1402 (apm-UAF, offsets from 14.00 + shiftfit) payload=hen.bin|goldhen.bin
+2026-11-19T22:04:46+00:00 [st] FW-KTABLE idt_rsvd=undefined prison0=undefined rootvnode=undefined kpatch=patchset.bin (afterglow) payload=sploithen.bin src=ps4_offsets.js
+2026-11-19T22:04:46+00:00 [wk] 1/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-19T22:04:46+00:00 [st] WEBKIT-ATTEMPT 1/15
+2026-11-19T22:04:46+00:00 [wk] 1/15 SSV-BUILD k=2-n=512
+2026-11-19T22:04:46+00:00 [wk] 1/15 SSV-BUILT duplicate-index=2
+2026-11-19T22:04:46+00:00 [wk] 1/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-19T22:04:46+00:00 [wk] 1/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-19T22:04:46+00:00 [wk] 1/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-19T22:04:46+00:00 [wk] 1/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-19T22:04:46+00:00 [wk] 1/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-19T22:04:47+00:00 [wk] 1/15 ADDROF-COVERAGE chars=17701392-need=35402768-have=3200000-minSlots=4425346
+2026-11-19T22:04:47+00:00 [wk] 1/15 ADDROF-COPY chars=17701392-source-covered=false
+2026-11-19T22:04:47+00:00 [wk] 1/15 ADDROF-POINTERS HOST=0x201eb5b80-TARGET=0x201eb5bc0-HOST2=0x201eb5b80-TARGET2=0x201eb5bc0
+2026-11-19T22:04:47+00:00 [wk] 1/15 ADDROF-RETURNED sploithen-core-114
+2026-11-19T22:04:47+00:00 [wk] 1/15 TRAEGER-WACHSEN slots=4425346-bytes=35402768
+2026-11-19T22:04:47+00:00 [wk] 1/15 ADDROF-FAIL repeat=true-distinct=true-plausible=true-covered=false-minSlots=4425346-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-19T22:04:47+00:00 [st] ADDROF-FAIL [1] repeat=true-distinct=true-plausible=true-covered=false-minSlots=4425346-retry-safe=true-candidate-seen=false-candidate-mutated=false
+2026-11-19T22:04:47+00:00 [wk] 1/15 CORE-RETRY reason=addrof-validation-next-attempt=2-limit=15
+2026-11-19T22:04:47+00:00 [wk] 2/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-19T22:04:47+00:00 [st] WEBKIT-ATTEMPT 2/15
+2026-11-19T22:04:47+00:00 [wk] 2/15 SSV-BUILD k=2-n=512
+2026-11-19T22:04:47+00:00 [wk] 2/15 SSV-BUILT duplicate-index=2
+2026-11-19T22:04:47+00:00 [wk] 2/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-19T22:04:47+00:00 [wk] 2/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-19T22:04:47+00:00 [wk] 2/15 ADDROF-PREP-BEGIN slots=4425346-bytes=35402768
+2026-11-19T22:04:48+00:00 [wk] 2/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-19T22:04:48+00:00 [wk] 2/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-19T22:04:48+00:00 [wk] 2/15 ADDROF-COVERAGE chars=924176-need=1848336-have=35402768-minSlots=231042
+2026-11-19T22:04:48+00:00 [wk] 2/15 ADDROF-RETURNED sploithen-core-114
+2026-11-19T22:04:48+00:00 [wk] 2/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-19T22:04:48+00:00 [wk] 2/15 ADDROF-POINTERS HOST=0x20101c140-TARGET=0x20101c180-HOST2=0x20101c140-TARGET2=0x20101c180
+2026-11-19T22:04:48+00:00 [wk] 2/15 FAKE-ADDRESS host=0x20101c140-fake=0x20101c150-delta=0x10
+2026-11-19T22:04:48+00:00 [wk] 2/15 SSV-GROOM-ENTER n=512
+2026-11-19T22:04:48+00:00 [wk] 2/15 PREDECESSOR-FILLED qwords=65536-fake=0x20101c150
+2026-11-19T22:04:48+00:00 [wk] 2/15 SSV-RETURNED-CLEARED length=327681-predecessor-cleared=true
+2026-11-19T22:04:48+00:00 [wk] 2/15 RW-CARRIER sid=0x10410-vector=0x2010e2300-length=0x100-mode=0x0
+2026-11-19T22:04:48+00:00 [wk] 2/15 JSC-PROFILE u8=0x28-u8flags=0x8-mode=0x0-obj=0x18-objflags=0x0-fn=0x1a-fnflags=0xe-nx=0x8-nxflags=0x0
+2026-11-19T22:04:48+00:00 [wk] 2/15 RW-HEADER-HEX 1004010000280800a8419e010200000000230e0102000000000100000000000000000000000000005800000000000000
+2026-11-19T22:04:48+00:00 [wk] 2/15 HOLDER cell=0x20101c180-textarea=0x2019964a8-markerA=0x201180160-markerB=0x2011801a0
+2026-11-19T22:04:48+00:00 [wk] 2/15 READ-PRIMITIVE-PASS arbitrary-read-established-firmware-offsets-asserted=none
+2026-11-19T22:04:48+00:00 [st] PAIR-STATUS state=disabled promoted=false   (promotion off: the 137 MB stays pinned)
+2026-11-19T22:04:48+00:00 [st] PROOF-OK module-bases-0x4000-aligned
+2026-11-19T22:04:48+00:00 [st] BASES webkit=81ada4000 libkernel=81f720000
+2026-11-19T22:04:48+00:00 [st] HX1400-LIBKERNEL-ALIGN adjust=0x3d80 base=81f720000
+2026-11-19T22:04:48+00:00 [st] PRIMITIVE-OK
+2026-11-19T22:04:48+00:00 [st] PROOF-OK gadget-table-fits-module  15/15
+2026-11-19T22:04:48+00:00 [st] STUBS seeded=0 scanned=24
+2026-11-19T22:04:48+00:00 [st] PROOF-OK syscall-page-needs-stub
+2026-11-19T22:04:48+00:00 [st] AG-HANDOFF afterglow module pre-loaded, handing off
+2026-11-19T22:04:49+00:00 [st] AG [pre] params ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T22:04:49+00:00 [pre] params ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T22:04:49+00:00 [st] AG [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-19T22:04:49+00:00 [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-19T22:04:49+00:00 [st] AG afterglow -- supplied raw13 chain, rebuilt SploitHEN for PS4 14.02
+2026-11-19T22:04:49+00:00 afterglow -- supplied raw13 chain, rebuilt SploitHEN for PS4 14.02
+2026-11-19T22:04:49+00:00 [st] AG [SploitHEN] 14.02 startup options 0x39
+2026-11-19T22:04:49+00:00 [SploitHEN] 14.02 startup options 0x39
+2026-11-19T22:04:49+00:00 [st] AG [pre] 298776 bytes ready for PS4 14.02
+2026-11-19T22:04:49+00:00 [pre] 298776 bytes ready for PS4 14.02
+2026-11-19T22:04:49+00:00 [st] AG   pinned to core 6 of [6,7]
+2026-11-19T22:04:49+00:00   pinned to core 6 of [6,7]
+2026-11-19T22:04:49+00:00 [st] AG [1] firing first take ...
+2026-11-19T22:04:49+00:00 [1] firing first take ...
+2026-11-19T22:04:49+00:00 [st] AG     rop stack takes 70 calls per entry
+2026-11-19T22:04:49+00:00     rop stack takes 70 calls per entry
+2026-11-19T22:04:49+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:04:49+00:00 [st] AG [1] take returned -1, scanning 16384 bytes
+2026-11-19T22:04:49+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:04:49+00:00 [1] take returned -1, scanning 16384 bytes
+2026-11-19T22:04:49+00:00 [st] AG [1] leak: queue=-1 sprays=126 anchor=0xffffffff850a6c30 (both readings agree)
+2026-11-19T22:04:49+00:00 [1] leak: queue=-1 sprays=126 anchor=0xffffffff850a6c30 (both readings agree)
+2026-11-19T22:04:49+00:00 [st] AG     base 0xffffffff84fc0000
+2026-11-19T22:04:49+00:00     base 0xffffffff84fc0000
+2026-11-19T22:04:49+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:04:49+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:04:49+00:00 [st] AG [1b] gadget scan: chain=-1
+2026-11-19T22:04:49+00:00 [1b] gadget scan: chain=-1
+2026-11-19T22:04:49+00:00 [st] AG [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-19T22:04:49+00:00 [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-19T22:04:49+00:00 [st] AG [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-19T22:04:49+00:00 [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-19T22:04:49+00:00 [st] AG [3a] walking 112 of 420 entries, 135 mapped
+2026-11-19T22:04:49+00:00 [3a] walking 112 of 420 entries, 135 mapped
+2026-11-19T22:04:49+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:04:49+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:04:49+00:00 [st] AG [3] chain=-1 file=0xffffff4b212711e0 ops=0xffffffff86a3c4f8
+2026-11-19T22:04:49+00:00 [3] chain=-1 file=0xffffff4b212711e0 ops=0xffffffff86a3c4f8
+2026-11-19T22:04:49+00:00 [st] AG     handles implausible -- nothing written
+2026-11-19T22:04:49+00:00     handles implausible -- nothing written
+2026-11-19T22:04:49+00:00 [st] AG attempt 1 fell short -- going again
+2026-11-19T22:04:49+00:00 attempt 1 fell short -- going again
+2026-11-19T22:04:50+00:00 [st] AG afterglow -- supplied raw13 chain, rebuilt SploitHEN for PS4 14.02
+2026-11-19T22:04:50+00:00 afterglow -- supplied raw13 chain, rebuilt SploitHEN for PS4 14.02
+2026-11-19T22:04:50+00:00 [st] AG [SploitHEN] 14.02 startup options 0x39
+2026-11-19T22:04:50+00:00 [SploitHEN] 14.02 startup options 0x39
+2026-11-19T22:04:50+00:00 [st] AG [pre] 298776 bytes ready for PS4 14.02
+2026-11-19T22:04:50+00:00 [pre] 298776 bytes ready for PS4 14.02
+2026-11-19T22:04:50+00:00 [st] AG   pinned to core 6 of [6]
+2026-11-19T22:04:50+00:00   pinned to core 6 of [6]
+2026-11-19T22:04:50+00:00 [st] AG [1] base 0xffffffff84fc0000, carried over from this boot
+2026-11-19T22:04:50+00:00 [1] base 0xffffffff84fc0000, carried over from this boot
+2026-11-19T22:04:50+00:00 [st] AG     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:04:50+00:00     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:04:50+00:00 [st] AG [1b] gadget scan: chain=-1
+2026-11-19T22:04:50+00:00 [1b] gadget scan: chain=-1
+2026-11-19T22:04:50+00:00 [st] AG [1b] swap_rbp at scan+512 rva=0xa81478 (same)
+2026-11-19T22:04:50+00:00 [1b] swap_rbp at scan+512 rva=0xa81478 (same)
+2026-11-19T22:04:50+00:00 [st] AG [2] probe fd 210 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-19T22:04:50+00:00 [2] probe fd 210 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-19T22:04:50+00:00 [st] AG [3a] walking 113 of 420 entries, 136 mapped
+2026-11-19T22:04:50+00:00 [3a] walking 113 of 420 entries, 136 mapped
+2026-11-19T22:08:48+00:00 [run] page /
+2026-11-19T22:08:51+00:00 [run] page /launch.html
+2026-11-19T22:08:51+00:00 [page] launch.html alive ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T22:08:51+00:00 [ui] jb-g loaded ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T22:08:51+00:00 [st] BUILD jb=skipjb2 base=ef1670a
+2026-11-19T22:08:51+00:00 [st] FW 14.02
+2026-11-19T22:08:51+00:00 [st] PROOF-OK kernel-table-present  fw=14.02 missing=[] -- dump this firmware with kdump5.html and derive its table with tools/kderive.py; stage=pre_primitive
+2026-11-19T22:08:51+00:00 [st] PROOF-OK kpatch-table-present  missing=[] blob=patchset.bin (afterglow) -- build it from patches/<fw>.c, see patches/1300.c
+2026-11-19T22:08:51+00:00 [st] PROOF-OK payload-table-present  missing=[] payload=sploithen.bin
+2026-11-19T22:08:51+00:00 [st] FW-STATUS state=14.02 webkit=assumed-13.52-identical kernel=afterglow-1402 (apm-UAF, offsets from 14.00 + shiftfit) payload=hen.bin|goldhen.bin
+2026-11-19T22:08:51+00:00 [st] FW-KTABLE idt_rsvd=undefined prison0=undefined rootvnode=undefined kpatch=patchset.bin (afterglow) payload=sploithen.bin src=ps4_offsets.js
+2026-11-19T22:08:51+00:00 [wk] 1/15 ATTEMPT-START attempt-persisted=true-capture-ms=50-compose-ms=100
+2026-11-19T22:08:51+00:00 [st] WEBKIT-ATTEMPT 1/15
+2026-11-19T22:08:51+00:00 [wk] 1/15 SSV-BUILD k=2-n=512
+2026-11-19T22:08:51+00:00 [wk] 1/15 SSV-BUILT duplicate-index=2
+2026-11-19T22:08:51+00:00 [wk] 1/15 SSV-STORE-ENTER writer-ref=0xfffe
+2026-11-19T22:08:51+00:00 [wk] 1/15 SSV-STORED fake-host-and-probe-holder-not-serialized
+2026-11-19T22:08:51+00:00 [wk] 1/15 ADDROF-PREP-BEGIN slots=400000-bytes=3200000
+2026-11-19T22:08:51+00:00 [wk] 1/15 ADDROF-CARRIER-DONE host-holder-host-holder
+2026-11-19T22:08:51+00:00 [wk] 1/15 ADDROF-WRAPPER-READY wait=50ms
+2026-11-19T22:08:51+00:00 [wk] 1/15 ADDROF-COVERAGE chars=924176-need=1848336-have=3200000-minSlots=231042
+2026-11-19T22:08:51+00:00 [wk] 1/15 ADDROF-RETURNED sploithen-core-114
+2026-11-19T22:08:51+00:00 [wk] 1/15 ADDROF-COPY chars=924176-source-covered=true
+2026-11-19T22:08:51+00:00 [wk] 1/15 ADDROF-POINTERS HOST=0x201cd5b00-TARGET=0x201cd5b40-HOST2=0x201cd5b00-TARGET2=0x201cd5b40
+2026-11-19T22:08:51+00:00 [wk] 1/15 SSV-GROOM-ENTER n=512
+2026-11-19T22:08:51+00:00 [wk] 1/15 FAKE-ADDRESS host=0x201cd5b00-fake=0x201cd5b10-delta=0x10
+2026-11-19T22:08:52+00:00 [wk] 1/15 PREDECESSOR-FILLED qwords=65536-fake=0x201cd5b10
+2026-11-19T22:08:52+00:00 [wk] 1/15 SSV-RETURNED-CLEARED length=327681-predecessor-cleared=true
+2026-11-19T22:08:52+00:00 [wk] 1/15 RW-CARRIER sid=0x10640-vector=0x200fe3400-length=0x100-mode=0x0
+2026-11-19T22:08:52+00:00 [wk] 1/15 JSC-PROFILE u8=0x28-u8flags=0x8-mode=0x0-obj=0x18-objflags=0x0-fn=0x1a-fnflags=0xe-nx=0x8-nxflags=0x0
+2026-11-19T22:08:52+00:00 [wk] 1/15 HOLDER cell=0x201cd5b40-textarea=0x2017aa4a8-markerA=0x2010743e0-markerB=0x201074400
+2026-11-19T22:08:52+00:00 [wk] 1/15 RW-HEADER-HEX 4006010000280800a8417f01020000000034fe0002000000000100000000000000000000000000005800000000000000
+2026-11-19T22:08:52+00:00 [wk] 1/15 READ-PRIMITIVE-PASS arbitrary-read-established-firmware-offsets-asserted=none
+2026-11-19T22:08:52+00:00 [st] PAIR-STATUS state=disabled promoted=false   (promotion off: the 137 MB stays pinned)
+2026-11-19T22:08:52+00:00 [st] PRIMITIVE-OK
+2026-11-19T22:08:52+00:00 [st] BASES webkit=8199c0000 libkernel=8251cc000
+2026-11-19T22:08:52+00:00 [st] PROOF-OK module-bases-0x4000-aligned
+2026-11-19T22:08:52+00:00 [st] HX1400-LIBKERNEL-ALIGN adjust=0x3d80 base=8251cc000
+2026-11-19T22:08:52+00:00 [st] PROOF-OK gadget-table-fits-module  15/15
+2026-11-19T22:08:52+00:00 [st] STUBS seeded=0 scanned=24
+2026-11-19T22:08:52+00:00 [st] PROOF-OK syscall-page-needs-stub
+2026-11-19T22:08:52+00:00 [st] AG-HANDOFF afterglow module pre-loaded, handing off
+2026-11-19T22:08:52+00:00 [st] AG [pre] params ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T22:08:52+00:00 [pre] params ?v=sploithen110&log=1&afterglow=run&mode=sploithen&payload=sploithen.bin&attempts=15&shnstop=0
+2026-11-19T22:08:52+00:00 [st] AG [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-19T22:08:52+00:00 [pre] ua Mozilla/5.0 (PlayStation; PlayStation 4/14.02) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15
+2026-11-19T22:08:52+00:00 [st] AG afterglow -- supplied raw13 chain, rebuilt SploitHEN for PS4 14.02
+2026-11-19T22:08:52+00:00 afterglow -- supplied raw13 chain, rebuilt SploitHEN for PS4 14.02
+2026-11-19T22:08:52+00:00 [st] AG [SploitHEN] 14.02 startup options 0x39
+2026-11-19T22:08:52+00:00 [SploitHEN] 14.02 startup options 0x39
+2026-11-19T22:08:52+00:00 [st] AG [pre] 298776 bytes ready for PS4 14.02
+2026-11-19T22:08:52+00:00 [pre] 298776 bytes ready for PS4 14.02
+2026-11-19T22:08:52+00:00 [st] AG   pinned to core 6 of [6,7]
+2026-11-19T22:08:52+00:00   pinned to core 6 of [6,7]
+2026-11-19T22:08:52+00:00 [st] AG [1] firing first take ...
+2026-11-19T22:08:52+00:00 [1] firing first take ...
+2026-11-19T22:08:52+00:00 [st] AG     rop stack takes 70 calls per entry
+2026-11-19T22:08:52+00:00     rop stack takes 70 calls per entry
+2026-11-19T22:08:52+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:08:52+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:08:52+00:00 [st] AG [1] take returned -1, scanning 16384 bytes
+2026-11-19T22:08:52+00:00 [1] take returned -1, scanning 16384 bytes
+2026-11-19T22:08:52+00:00 [st] AG [1] leak: queue=-1 sprays=126 anchor=0xffffffff8d29ac30 (both readings agree)
+2026-11-19T22:08:52+00:00 [1] leak: queue=-1 sprays=126 anchor=0xffffffff8d29ac30 (both readings agree)
+2026-11-19T22:08:52+00:00 [st] AG     base 0xffffffff8d1b4000
+2026-11-19T22:08:52+00:00     base 0xffffffff8d1b4000
+2026-11-19T22:08:52+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:08:52+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:08:52+00:00 [st] AG [1b] gadget scan: chain=-1
+2026-11-19T22:08:52+00:00 [1b] gadget scan: chain=-1
+2026-11-19T22:08:52+00:00 [st] AG [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-19T22:08:52+00:00 [1b] swap_rbp at scan+1808 rva=0xa81478 (shifted 1296)
+2026-11-19T22:08:52+00:00 [st] AG [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-19T22:08:52+00:00 [2] probe fd 104 on /dev/rng, 2256 bytes of spare room behind libc
+2026-11-19T22:08:52+00:00 [st] AG [3a] walking 68 of 420 entries, 137 mapped
+2026-11-19T22:08:52+00:00 [3a] walking 68 of 420 entries, 137 mapped
+2026-11-19T22:08:52+00:00 [st] AG     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:08:52+00:00     window 0.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:08:52+00:00 [st] AG [3] chain=-1 file=0xffffafde28dec340 ops=0xffffffff8ec304f8
+2026-11-19T22:08:52+00:00 [4] mapping 66 at 0xffffafde30500a80 rights=0x5 ceiling=0x15
+2026-11-19T22:08:52+00:00 [3] chain=-1 file=0xffffafde28dec340 ops=0xffffffff8ec304f8
+2026-11-19T22:08:52+00:00 [st] AG [4] mapping 66 at 0xffffafde30500a80 rights=0x5 ceiling=0x15
+2026-11-19T22:08:52+00:00 [st] AG     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:08:52+00:00     window 1.00 ms for 126 setsockopt in 2 entries
+2026-11-19T22:08:52+00:00 [st] AG [5] widen and hook: -1
+2026-11-19T22:08:52+00:00 [5] widen and hook: -1
+2026-11-19T22:08:52+00:00 [st] AG [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-19T22:08:52+00:00 [5b] bootstrap fixup: offset byte at +113 shifted aa->ae (+0x400)
+2026-11-19T22:08:52+00:00 [st] AG [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-19T22:08:52+00:00 [5b] bootstrap fixup: offset byte at +120 shifted aa->ae (+0x400)
+2026-11-19T22:08:53+00:00 [st] AG [6] kernel patched, rwx is open -- 4 shots used
+2026-11-19T22:08:53+00:00 [6] kernel patched, rwx is open -- 4 shots used
+2026-11-19T22:08:53+00:00 [st] AG [7] gate is live, thread 0xffffafde0721f210
+2026-11-19T22:08:53+00:00 [7] gate is live, thread 0xffffafde0721f210
+2026-11-19T22:08:53+00:00 [st] AG [8] 15 of 15 kernel patches in place
+2026-11-19T22:08:53+00:00 [8] 15 of 15 kernel patches in place
+2026-11-19T22:08:53+00:00 [st] AG [9] jailbroken, uid 0
+2026-11-19T22:08:53+00:00 [9] jailbroken, uid 0
+2026-11-19T22:08:53+00:00 [st] AG [10] kernel interface is live -- 220 handles held open
+2026-11-19T22:08:53+00:00 [10] kernel interface is live -- 220 handles held open
+2026-11-19T22:08:53+00:00 [t] reading the padding at 0xffffffff8dcee400
+2026-11-19T22:08:53+00:00 [st] AG [t] reading the padding at 0xffffffff8dcee400
+2026-11-19T22:08:53+00:00 [st] AG [t] it holds 0x0000000000000000
+2026-11-19T22:08:53+00:00 [t] it holds 0x0000000000000000
+2026-11-19T22:08:53+00:00 [st] AG [t] looking for the device table across 220 handles
+2026-11-19T22:08:53+00:00 [t] looking for the device table across 220 handles
+2026-11-19T22:08:53+00:00 [st] AG [t] 220 of 220 handles on the copy
+2026-11-19T22:08:53+00:00 [t] 220 of 220 handles on the copy
+2026-11-19T22:08:53+00:00 [st] AG [t] 4 of 4 queues on the copy
+2026-11-19T22:08:53+00:00 [t] 4 of 4 queues on the copy
+2026-11-19T22:08:53+00:00 [st] AG [t] note lists emptied on 4 of 4 queues
+2026-11-19T22:08:53+00:00 [t] note lists emptied on 4 of 4 queues
+2026-11-19T22:08:53+00:00 [st] AG [t] all 220 handles are on the copy
+2026-11-19T22:08:53+00:00 [t] all 220 handles are on the copy
+2026-11-19T22:08:53+00:00 [st] AG handles defused -- this page may close
+2026-11-19T22:08:53+00:00 handles defused -- this page may close
+2026-11-19T22:08:53+00:00 [st] AG [p] Attempting to load sploithen.bin
+2026-11-19T22:08:53+00:00 [p] Attempting to load sploithen.bin
+2026-11-19T22:08:53+00:00 [st] AG [SploitHEN] 14.02 startup options 0x39
+2026-11-19T22:08:53+00:00 [SploitHEN] 14.02 startup options 0x39
+2026-11-19T22:08:53+00:00 [st] AG [p] 14.02 kernel patchset applied
+2026-11-19T22:08:53+00:00 [p] 14.02 kernel patchset applied
+2026-11-19T22:08:53+00:00 [st] AG [p] entry page executes in ring 3, loading payload
+2026-11-19T22:08:53+00:00 [p] entry page executes in ring 3, loading payload
+2026-11-19T22:08:55+00:00 [st] AG [p] payload copied and verified, starting thread
+2026-11-19T22:08:55+00:00 [p] payload copied and verified, starting thread
+2026-11-19T22:08:55+00:00 [st] AG [p] pthread_create at 0x00000008251e54d0 = libkernel +0x194d0
+2026-11-19T22:08:55+00:00 [p] pthread_create at 0x00000008251e54d0 = libkernel +0x194d0
+2026-11-19T22:08:55+00:00 [st] AG [p] 298776 bytes at 0x00000002009a0000, thread rc=0 -- running
+2026-11-19T22:08:55+00:00 [p] 298776 bytes at 0x00000002009a0000, thread rc=0 -- running
+2026-11-19T22:08:55+00:00 [st] AG [p] sploithen.bin thread started; startup stages follow in the log
+2026-11-19T22:08:55+00:00 [p] sploithen.bin thread started; startup stages follow in the log
+2026-11-19T22:08:55+00:00 [st] AG ========================================
+2026-11-19T22:08:55+00:00 ========================================
+2026-11-19T22:08:55+00:00 [st] AG   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-19T22:08:55+00:00   KERNEL JAILBREAK COMPLETE -- FW 14.02
+2026-11-19T22:08:55+00:00 [st] AG   Patches: 15/15
+2026-11-19T22:08:55+00:00   Patches: 15/15
+2026-11-19T22:08:55+00:00 [st] AG   Payload: sploithen.bin
+2026-11-19T22:08:55+00:00   Payload: sploithen.bin
+2026-11-19T22:08:55+00:00 [st] AG ========================================
+2026-11-19T22:08:55+00:00 [st] AG [SploitHEN] kernel/shell patches value=0x0
+2026-11-19T22:08:55+00:00 [SploitHEN] kernel/shell patches value=0x0
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] Starting 14.02, options 0x39 groups 0x1f
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu: waiting for SceShellUI
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu proc=ffffafde071b2238
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu fb scan=0 pcb=0 tab=0 mod=0
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu pr m=0 off=8e430 tcb=0 f=0
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu pr m=0 off=8e830 tcb=880f40020 f=880f50080
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu tls hit=8e830 fsb=880f50080
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu ctx mono=8383d8000 fsb=880f50080 k=80bdc4000
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu TLS=880f50080 libkernel=80bdc4000
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu image=9a0000000 span=d0000
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu arena=900000000
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] FTP mapped=9c0000000 span=10000
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] binloader mapped=9d0000000 span=10000
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu native code writer installed
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu nw td=ffffafde1d484590 pcb=ffffff807682fb80 rip=ffffffff8d376bc0 rsp=ffffff807682faa8 r0
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu seed td=ffffafde1d484590 pcb=ffffff807682fb80 fs=880f50080 rb=880f50080 h0=880f50080
+2026-11-19T22:08:55+00:00 [klog] [SPLOIT] menu gate released rip=ffffffff8d3e4db5 rsp=ffffff807682f9e8
+2026-11-19T22:08:55+00:00 [st] AG [SploitHEN] menu process value=0x1
+2026-11-19T22:08:55+00:00 [SploitHEN] menu process value=0x1
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] menu custom tools: 32 actions result=0
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] menu settings hooks: installed (init=8 writes=136)
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] menu startup result: 0
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] FTP phase=4 result=3 import=0 listener=-1 active=0
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] binloader phase=4 result=3 import=0 listener=-1 active=0
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] console load notification sent
+2026-11-19T22:08:56+00:00 ========================================
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] Core ready, optional startup warnings 0x4
+2026-11-19T22:08:56+00:00 [klog] SploitHen V1.1.0 loaded coded by ItsSploited
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] FTP menu supervisor enter
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] FTP listening on port 2121
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] FTP menu listener port 2121 nonblock=1
+2026-11-19T22:08:56+00:00 [klog] [SPLOIT] FTP toast: FTP On 192.168.1.139 on port 2121
+2026-11-19T22:08:56+00:00 [st] AG [SploitHEN] FTP result=0x3 phase=4 operation=3
+2026-11-19T22:08:56+00:00 [SploitHEN] FTP result=0x3 phase=4 operation=3
+2026-11-19T22:08:56+00:00 [st] AG [SploitHEN] Binloader result=0x3 phase=4 operation=3
+2026-11-19T22:08:56+00:00 [SploitHEN] Binloader result=0x3 phase=4 operation=3
+2026-11-19T22:08:56+00:00 [st] AG [SploitHEN] startup complete value=0x4
+2026-11-19T22:08:56+00:00 [SploitHEN] startup complete value=0x4
+2026-11-19T22:08:56+00:00 [st] AG SploitHen V1.1.0 loaded coded by ItsSploited
+2026-11-19T22:08:56+00:00 SploitHen V1.1.0 loaded coded by ItsSploited
+2026-11-19T22:08:56+00:00 [st] AG [SploitHEN] optional startup warnings 0x4
+2026-11-19T22:08:56+00:00 [SploitHEN] optional startup warnings 0x4
+2026-11-19T22:09:31+00:00 [klog] [SPLOIT] FTP client connected fd=3 fl=6
+2026-11-19T22:09:36+00:00 [klog] [SPLOIT] FTP cmd AUTH TLS
+2026-11-19T22:09:41+00:00 [klog] [SPLOIT] FTP cmd AUTH SSL
+2026-11-19T22:09:46+00:00 [klog] [SPLOIT] FTP cmd USER gg
+2026-11-19T22:09:51+00:00 [klog] [SPLOIT] FTP cmd PASS
+2026-11-19T22:09:56+00:00 [klog] [SPLOIT] FTP cmd OPTS UTF8 ON
+2026-11-19T22:10:01+00:00 [klog] [SPLOIT] FTP cmd PWD
+2026-11-19T22:10:06+00:00 [klog] [SPLOIT] FTP cmd TYPE I
+2026-11-19T22:10:11+00:00 [klog] [SPLOIT] FTP cmd PASV
+2026-11-19T22:10:11+00:00 [klog] [SPLOIT] FTP pasv adv=192.168.1.139

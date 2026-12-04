@@ -1,0 +1,19 @@
+{
+  "firmware": "14.02",
+  "image_size": 298776,
+  "compressed_size": 257654,
+  "elf_size": 712216,
+  "elf_entry": 9380,
+  "elf_image_extent": 718885,
+  "services": [
+    "ftp",
+    "menu",
+    "shell",
+    "notify"
+  ],
+  "attempts": 15,
+  "delay_ticks": 500,
+  "stop_stage": 0,
+  "sha256": "af165d41da99d4878b9312b9912892e1ef61eba8ca8535dd1eccd886814b4b53",
+  "elf_sha256": "1048094c82beb22d58cf1b71e7544fb04ad01a71a52b87474ec9e6495d851110"
+}

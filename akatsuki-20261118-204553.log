@@ -1,0 +1,8 @@
+2026-11-18T19:42:32+00:00 [payload] TCP 9023 busy ([WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted) -- retrying every 10 s
+2026-11-18T19:42:32+00:00 [payload] UDP 9023 busy ([WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted) -- retrying every 10 s
+2026-11-18T19:42:32+00:00 [klog] UDP 3232 busy ([WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted) -- retrying every 10 s
+2026-11-18T19:42:32+00:00 [run] server up on 192.168.1.75:8032
+2026-11-18T19:42:34+00:00 [run] page /
+2026-11-18T19:42:52+00:00 [klog] UDP listener on 0.0.0.0:3232 -- payload printf
+2026-11-18T19:42:52+00:00 [payload] UDP listener on 0.0.0.0:9023
+2026-11-18T19:42:52+00:00 [payload] TCP debug listener on 0.0.0.0:9023
